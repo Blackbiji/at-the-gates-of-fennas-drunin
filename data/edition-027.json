@@ -1,0 +1,2907 @@
+{
+  "version": "0.1.27",
+  "folders": {
+    "fr": [
+      {
+        "id": "OSw82oOY9B1mEgyO",
+        "path": [
+          "F — Le Bosquet de Chênes"
+        ],
+        "parent": null,
+        "sort": 600000,
+        "sorting": "m",
+        "color": null
+      },
+      {
+        "id": "RMuAXeMYIfkgrbSC",
+        "path": [
+          "C — Les habitants de Fennas Drúnin"
+        ],
+        "parent": null,
+        "sort": 300000,
+        "sorting": "m",
+        "color": null
+      },
+      {
+        "id": "WDDxIP4h4pFrz8CD",
+        "path": [
+          "B — Ceux qui arrivent à Fennas Drúnin"
+        ],
+        "parent": null,
+        "sort": 200000,
+        "sorting": "m",
+        "color": null
+      },
+      {
+        "id": "WO1ddHdd6Dfiud0G",
+        "path": [
+          "Annexes"
+        ],
+        "parent": null,
+        "sort": 1200000,
+        "sorting": "m",
+        "color": null
+      },
+      {
+        "id": "bCueCZwvmFPGNXFY",
+        "path": [
+          "D - Le Marché"
+        ],
+        "parent": null,
+        "sort": 400000,
+        "sorting": "a",
+        "color": null
+      },
+      {
+        "id": "eRcZSp0UF42YAsqE",
+        "path": [
+          "A — Introduction"
+        ],
+        "parent": null,
+        "sort": 100000,
+        "sorting": "m",
+        "color": null
+      },
+      {
+        "id": "oo5mOGrdIAR4ZxlK",
+        "path": [
+          "H — Sur la piste de Toran"
+        ],
+        "parent": null,
+        "sort": 800000,
+        "sorting": "m",
+        "color": null
+      },
+      {
+        "id": "pMMtqtcZoShyNL5U",
+        "path": [
+          "J - Conclusion"
+        ],
+        "parent": null,
+        "sort": 1050000,
+        "sorting": "a",
+        "color": null
+      },
+      {
+        "id": "pwpxwsT8VjXPnrsa",
+        "path": [
+          "G — Un retard inhabituel"
+        ],
+        "parent": null,
+        "sort": 700000,
+        "sorting": "m",
+        "color": null
+      },
+      {
+        "id": "su6meWdVcR6FN5M3",
+        "path": [
+          "E — L’Étendard de Bataille"
+        ],
+        "parent": null,
+        "sort": 500000,
+        "sorting": "m",
+        "color": null
+      },
+      {
+        "id": "vomDLwhmTkOCFfRV",
+        "path": [
+          "I — La confrontation"
+        ],
+        "parent": null,
+        "sort": 900000,
+        "sorting": "m",
+        "color": null
+      },
+      {
+        "id": "1C67FZueMLWddTLG",
+        "path": [
+          "Annexes",
+          "Fennas Drúnin"
+        ],
+        "parent": "WO1ddHdd6Dfiud0G",
+        "sort": -243750,
+        "sorting": "m",
+        "color": null
+      },
+      {
+        "id": "OHsBSVlkdzTcGtT1",
+        "path": [
+          "Annexes",
+          "Le Troisième Âge"
+        ],
+        "parent": "WO1ddHdd6Dfiud0G",
+        "sort": -75000,
+        "sorting": "a",
+        "color": null
+      },
+      {
+        "id": "akdCPdRo9V8RHccJ",
+        "path": [
+          "Annexes",
+          "L’Angle"
+        ],
+        "parent": "WO1ddHdd6Dfiud0G",
+        "sort": -187500,
+        "sorting": "m",
+        "color": null
+      },
+      {
+        "id": "geK6MshCJo66heKp",
+        "path": [
+          "Annexes",
+          "Points d'expérience et progression"
+        ],
+        "parent": "WO1ddHdd6Dfiud0G",
+        "sort": 0,
+        "sorting": "a",
+        "color": null
+      },
+      {
+        "id": "oxeI3FI90OTEmU3c",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens"
+        ],
+        "parent": "WO1ddHdd6Dfiud0G",
+        "sort": -300000,
+        "sorting": "a",
+        "color": null
+      },
+      {
+        "id": "fqcfjiOpPVonfCAC",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin"
+        ],
+        "parent": "oxeI3FI90OTEmU3c",
+        "sort": 0,
+        "sorting": "a",
+        "color": null
+      },
+      {
+        "id": "uwezYULBaFnKqVvO",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Les Bandits du Camp"
+        ],
+        "parent": "oxeI3FI90OTEmU3c",
+        "sort": 0,
+        "sorting": "a",
+        "color": null
+      },
+      {
+        "id": "0JCRhg1e8INqc2ag",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Garde de la Rivière"
+        ],
+        "parent": "fqcfjiOpPVonfCAC",
+        "sort": 0,
+        "sorting": "a",
+        "color": null
+      },
+      {
+        "id": "DznGnryltMRpYFN8",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Auberges et Tavernes"
+        ],
+        "parent": "fqcfjiOpPVonfCAC",
+        "sort": 0,
+        "sorting": "a",
+        "color": null
+      },
+      {
+        "id": "ITVDu62kmImRPA65",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Commerçants"
+        ],
+        "parent": "fqcfjiOpPVonfCAC",
+        "sort": 0,
+        "sorting": "a",
+        "color": null
+      },
+      {
+        "id": "SE7oZXCcNpJhfLo7",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Marché"
+        ],
+        "parent": "fqcfjiOpPVonfCAC",
+        "sort": 0,
+        "sorting": "a",
+        "color": null
+      },
+      {
+        "id": "eEisRyiqXc7KrVkS",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Campagnes et Environs"
+        ],
+        "parent": "fqcfjiOpPVonfCAC",
+        "sort": 0,
+        "sorting": "a",
+        "color": null
+      },
+      {
+        "id": "qiyBcEQaAzdcecZf",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Le Conseil"
+        ],
+        "parent": "fqcfjiOpPVonfCAC",
+        "sort": 0,
+        "sorting": "a",
+        "color": null
+      }
+    ],
+    "en": [
+      {
+        "id": "OSw82oOY9B1mEgyO",
+        "path": [
+          "F — The Oak Grove"
+        ],
+        "parent": null,
+        "sort": 600000,
+        "sorting": "m",
+        "color": null
+      },
+      {
+        "id": "RMuAXeMYIfkgrbSC",
+        "path": [
+          "C — The Inhabitants of Fennas Drúnin"
+        ],
+        "parent": null,
+        "sort": 300000,
+        "sorting": "m",
+        "color": null
+      },
+      {
+        "id": "WDDxIP4h4pFrz8CD",
+        "path": [
+          "B — Those Arriving in Fennas Drúnin"
+        ],
+        "parent": null,
+        "sort": 200000,
+        "sorting": "m",
+        "color": null
+      },
+      {
+        "id": "0cKGjp6gM5wZScng",
+        "path": [
+          "Appendices"
+        ],
+        "parent": null,
+        "sort": 1200000,
+        "sorting": "m",
+        "color": null
+      },
+      {
+        "id": "bCueCZwvmFPGNXFY",
+        "path": [
+          "D - The Market"
+        ],
+        "parent": null,
+        "sort": 400000,
+        "sorting": "a",
+        "color": null
+      },
+      {
+        "id": "eRcZSp0UF42YAsqE",
+        "path": [
+          "A — Introduction"
+        ],
+        "parent": null,
+        "sort": 100000,
+        "sorting": "m",
+        "color": null
+      },
+      {
+        "id": "oo5mOGrdIAR4ZxlK",
+        "path": [
+          "H — On Toran’s Trail"
+        ],
+        "parent": null,
+        "sort": 800000,
+        "sorting": "m",
+        "color": null
+      },
+      {
+        "id": "pMMtqtcZoShyNL5U",
+        "path": [
+          "J - Conclusion"
+        ],
+        "parent": null,
+        "sort": 1050000,
+        "sorting": "a",
+        "color": null
+      },
+      {
+        "id": "pwpxwsT8VjXPnrsa",
+        "path": [
+          "G — An Unusual Delay"
+        ],
+        "parent": null,
+        "sort": 700000,
+        "sorting": "m",
+        "color": null
+      },
+      {
+        "id": "su6meWdVcR6FN5M3",
+        "path": [
+          "E — The Battle Standard"
+        ],
+        "parent": null,
+        "sort": 500000,
+        "sorting": "m",
+        "color": null
+      },
+      {
+        "id": "vomDLwhmTkOCFfRV",
+        "path": [
+          "I — The Confrontation"
+        ],
+        "parent": null,
+        "sort": 900000,
+        "sorting": "m",
+        "color": null
+      },
+      {
+        "id": "1C67FZueMLWddTLG",
+        "path": [
+          "Appendices",
+          "Fennas Drúnin"
+        ],
+        "parent": "0cKGjp6gM5wZScng",
+        "sort": -243750,
+        "sorting": "m",
+        "color": null
+      },
+      {
+        "id": "725b8d156fed073a",
+        "path": [
+          "Appendices",
+          "The Third Age"
+        ],
+        "parent": "0cKGjp6gM5wZScng",
+        "sort": -75000,
+        "sorting": "a",
+        "color": null
+      },
+      {
+        "id": "akdCPdRo9V8RHccJ",
+        "path": [
+          "Appendices",
+          "The Angle"
+        ],
+        "parent": "0cKGjp6gM5wZScng",
+        "sort": -187500,
+        "sorting": "m",
+        "color": null
+      },
+      {
+        "id": "geK6MshCJo66heKp",
+        "path": [
+          "Appendices",
+          "Experience Points and Advancement"
+        ],
+        "parent": "0cKGjp6gM5wZScng",
+        "sort": 0,
+        "sorting": "a",
+        "color": null
+      },
+      {
+        "id": "AF7AV0V2oDj3D8Xg",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk"
+        ],
+        "parent": "0cKGjp6gM5wZScng",
+        "sort": -300000,
+        "sorting": "a",
+        "color": null
+      },
+      {
+        "id": "Ok2iQWDWBS3yfv9w",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin"
+        ],
+        "parent": "AF7AV0V2oDj3D8Xg",
+        "sort": 0,
+        "sorting": "a",
+        "color": null
+      },
+      {
+        "id": "OOS6vYrNJALOQiqZ",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "The Camp Bandits"
+        ],
+        "parent": "AF7AV0V2oDj3D8Xg",
+        "sort": 0,
+        "sorting": "a",
+        "color": null
+      },
+      {
+        "id": "2rcm6D4vXMa7jV8G",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "River Guard"
+        ],
+        "parent": "Ok2iQWDWBS3yfv9w",
+        "sort": 0,
+        "sorting": "a",
+        "color": null
+      },
+      {
+        "id": "TLBZMbQoebY7f4u3",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Inns and Taverns"
+        ],
+        "parent": "Ok2iQWDWBS3yfv9w",
+        "sort": 0,
+        "sorting": "a",
+        "color": null
+      },
+      {
+        "id": "BhIvKfemMRnomK9y",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Merchants"
+        ],
+        "parent": "Ok2iQWDWBS3yfv9w",
+        "sort": 0,
+        "sorting": "a",
+        "color": null
+      },
+      {
+        "id": "Oo5nrsSCkDSjruuI",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Market"
+        ],
+        "parent": "Ok2iQWDWBS3yfv9w",
+        "sort": 0,
+        "sorting": "a",
+        "color": null
+      },
+      {
+        "id": "Fzft0J9vXtr03VO1",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Countryside and Surroundings"
+        ],
+        "parent": "Ok2iQWDWBS3yfv9w",
+        "sort": 0,
+        "sorting": "a",
+        "color": null
+      },
+      {
+        "id": "0EecFeNZQiOGr7j4",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "The Council"
+        ],
+        "parent": "Ok2iQWDWBS3yfv9w",
+        "sort": 0,
+        "sorting": "a",
+        "color": null
+      }
+    ]
+  },
+  "actorFolders": {
+    "fr": [
+      {
+        "name": "Les Bandits du Camp",
+        "type": "Actor",
+        "folder": null,
+        "sorting": "m",
+        "_id": "TKhfej49XIg6Ntlg",
+        "description": "",
+        "sort": 300000,
+        "color": null,
+        "flags": {}
+      },
+      {
+        "type": "Actor",
+        "folder": null,
+        "name": "Personnages Joueurs",
+        "color": null,
+        "sorting": "m",
+        "_id": "W4XRqspe0I13rQoe",
+        "description": "",
+        "sort": 100000,
+        "flags": {}
+      },
+      {
+        "name": "Fennas Drunin",
+        "type": "Actor",
+        "folder": null,
+        "sorting": "m",
+        "_id": "ipyWcnwTatu6nn7m",
+        "description": "",
+        "sort": 200000,
+        "color": null,
+        "flags": {}
+      },
+      {
+        "name": "Commerçants",
+        "type": "Actor",
+        "folder": "ipyWcnwTatu6nn7m",
+        "sorting": "a",
+        "_id": "0ZlXaokvSXfG1TT5",
+        "description": "",
+        "sort": 0,
+        "color": null,
+        "flags": {}
+      },
+      {
+        "name": "Campagnes et Environs",
+        "type": "Actor",
+        "folder": "ipyWcnwTatu6nn7m",
+        "sorting": "a",
+        "_id": "6fw59jn7uQAw4tVK",
+        "description": "",
+        "sort": 0,
+        "color": null,
+        "flags": {}
+      },
+      {
+        "name": "Garde de la Rivière",
+        "type": "Actor",
+        "folder": "ipyWcnwTatu6nn7m",
+        "sorting": "a",
+        "_id": "A6YFi6IdN8o9f4KH",
+        "description": "",
+        "sort": 0,
+        "color": null,
+        "flags": {}
+      },
+      {
+        "name": "Auberges et Tavernes",
+        "type": "Actor",
+        "folder": "ipyWcnwTatu6nn7m",
+        "sorting": "a",
+        "_id": "Ftz17AQ8ZGO5fLhU",
+        "description": "",
+        "sort": 0,
+        "color": null,
+        "flags": {}
+      },
+      {
+        "name": "Marché",
+        "type": "Actor",
+        "folder": "ipyWcnwTatu6nn7m",
+        "sorting": "a",
+        "_id": "Z6tkAjB7uwMWzdOT",
+        "description": "",
+        "sort": 0,
+        "color": null,
+        "flags": {}
+      },
+      {
+        "name": "Le Conseil",
+        "type": "Actor",
+        "folder": "ipyWcnwTatu6nn7m",
+        "sorting": "a",
+        "_id": "nbSNMX5mDkSiaoV2",
+        "description": "",
+        "sort": 0,
+        "color": null,
+        "flags": {}
+      }
+    ],
+    "en": [
+      {
+        "name": "The Camp Bandits",
+        "type": "Actor",
+        "folder": null,
+        "sorting": "m",
+        "_id": "TKhfej49XIg6Ntlg",
+        "description": "",
+        "sort": 300000,
+        "color": null,
+        "flags": {}
+      },
+      {
+        "type": "Actor",
+        "folder": null,
+        "name": "Player Characters",
+        "color": null,
+        "sorting": "m",
+        "_id": "W4XRqspe0I13rQoe",
+        "description": "",
+        "sort": 100000,
+        "flags": {}
+      },
+      {
+        "name": "Fennas Drúnin",
+        "type": "Actor",
+        "folder": null,
+        "sorting": "m",
+        "_id": "ipyWcnwTatu6nn7m",
+        "description": "",
+        "sort": 200000,
+        "color": null,
+        "flags": {}
+      },
+      {
+        "name": "Merchants",
+        "type": "Actor",
+        "folder": "ipyWcnwTatu6nn7m",
+        "sorting": "a",
+        "_id": "0ZlXaokvSXfG1TT5",
+        "description": "",
+        "sort": 0,
+        "color": null,
+        "flags": {}
+      },
+      {
+        "name": "Countryside and Surroundings",
+        "type": "Actor",
+        "folder": "ipyWcnwTatu6nn7m",
+        "sorting": "a",
+        "_id": "6fw59jn7uQAw4tVK",
+        "description": "",
+        "sort": 0,
+        "color": null,
+        "flags": {}
+      },
+      {
+        "name": "River Guard",
+        "type": "Actor",
+        "folder": "ipyWcnwTatu6nn7m",
+        "sorting": "a",
+        "_id": "A6YFi6IdN8o9f4KH",
+        "description": "",
+        "sort": 0,
+        "color": null,
+        "flags": {}
+      },
+      {
+        "name": "Inns and Taverns",
+        "type": "Actor",
+        "folder": "ipyWcnwTatu6nn7m",
+        "sorting": "a",
+        "_id": "Ftz17AQ8ZGO5fLhU",
+        "description": "",
+        "sort": 0,
+        "color": null,
+        "flags": {}
+      },
+      {
+        "name": "Market",
+        "type": "Actor",
+        "folder": "ipyWcnwTatu6nn7m",
+        "sorting": "a",
+        "_id": "Z6tkAjB7uwMWzdOT",
+        "description": "",
+        "sort": 0,
+        "color": null,
+        "flags": {}
+      },
+      {
+        "name": "The Council",
+        "type": "Actor",
+        "folder": "ipyWcnwTatu6nn7m",
+        "sorting": "a",
+        "_id": "nbSNMX5mDkSiaoV2",
+        "description": "",
+        "sort": 0,
+        "color": null,
+        "flags": {}
+      }
+    ]
+  },
+  "entries": {
+    "fr": [
+      {
+        "id": "07de983b22b25b76",
+        "file": "chapter-e.fr.json",
+        "path": [
+          "E — L’Étendard de Bataille"
+        ],
+        "folder": "su6meWdVcR6FN5M3",
+        "kind": "adventure",
+        "name": "L’Étendard de Bataille"
+      },
+      {
+        "id": "0XzNOR9QVek6D8pK",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Auberges et Tavernes"
+        ],
+        "folder": "DznGnryltMRpYFN8",
+        "kind": "npc",
+        "name": "Maron"
+      },
+      {
+        "id": "0a4d8f26ee362f7a",
+        "file": "chapter-a.fr.json",
+        "path": [
+          "A — Introduction"
+        ],
+        "folder": "eRcZSp0UF42YAsqE",
+        "kind": "adventure",
+        "name": "2 — Plan du scénario d’initiation MERP-RMU"
+      },
+      {
+        "id": "11xa5GTjDxvjSWS4",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Le Conseil"
+        ],
+        "folder": "qiyBcEQaAzdcecZf",
+        "kind": "npc",
+        "name": "Nellanne"
+      },
+      {
+        "id": "13f83da00e55fe71",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Garde de la Rivière"
+        ],
+        "folder": "0JCRhg1e8INqc2ag",
+        "kind": "npc",
+        "name": "Halwen"
+      },
+      {
+        "id": "1NBTRWwI39FsTbKU",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Auberges et Tavernes"
+        ],
+        "folder": "DznGnryltMRpYFN8",
+        "kind": "npc",
+        "name": "Corvin"
+      },
+      {
+        "id": "1kKRg9klUsTW4Ln9",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Commerçants"
+        ],
+        "folder": "ITVDu62kmImRPA65",
+        "kind": "npc",
+        "name": "Turwol"
+      },
+      {
+        "id": "3403b92a0709d345",
+        "file": "chapter-h.fr.json",
+        "path": [
+          "H — Sur la piste de Toran"
+        ],
+        "folder": "oo5mOGrdIAR4ZxlK",
+        "kind": "adventure",
+        "name": "Sur la piste de Toran"
+      },
+      {
+        "id": "3oPZd77lXDhGdfXD",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Les Bandits du Camp"
+        ],
+        "folder": "uwezYULBaFnKqVvO",
+        "kind": "npc",
+        "name": "Keldan"
+      },
+      {
+        "id": "3p0JCQcl3YR06osv",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Auberges et Tavernes"
+        ],
+        "folder": "DznGnryltMRpYFN8",
+        "kind": "npc",
+        "name": "Edric Halwen"
+      },
+      {
+        "id": "3tJA3wFqZjHtMISI",
+        "file": "chapter-i.fr.json",
+        "path": [
+          "J - Conclusion"
+        ],
+        "folder": "pMMtqtcZoShyNL5U",
+        "kind": "adventure",
+        "name": "Conclusion"
+      },
+      {
+        "id": "4eQ2Ds3IjZ3mDL43",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Le Conseil"
+        ],
+        "folder": "qiyBcEQaAzdcecZf",
+        "kind": "npc",
+        "name": "Corvan"
+      },
+      {
+        "id": "4f7ad8b686089392",
+        "file": "chapter-a.fr.json",
+        "path": [
+          "A — Introduction"
+        ],
+        "folder": "eRcZSp0UF42YAsqE",
+        "kind": "adventure",
+        "name": "3 — Distribution et architecture"
+      },
+      {
+        "id": "4nW7tsf591ROURLx",
+        "file": "reference.fr.json",
+        "path": [
+          "Annexes",
+          "L’Angle"
+        ],
+        "folder": "akdCPdRo9V8RHccJ",
+        "kind": "reference",
+        "name": "L'Angle"
+      },
+      {
+        "id": "50eed207d2d7b725",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Garde de la Rivière"
+        ],
+        "folder": "0JCRhg1e8INqc2ag",
+        "kind": "npc",
+        "name": "Roderic"
+      },
+      {
+        "id": "60Nkd8x5yqwAGf8F",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Campagnes et Environs"
+        ],
+        "folder": "eEisRyiqXc7KrVkS",
+        "kind": "npc",
+        "name": "Bredan"
+      },
+      {
+        "id": "666K7VQx86PbeBSl",
+        "file": "reference.fr.json",
+        "path": [
+          "Annexes",
+          "Fennas Drúnin"
+        ],
+        "folder": "1C67FZueMLWddTLG",
+        "kind": "reference",
+        "name": "5 - Écuries et établissements de service"
+      },
+      {
+        "id": "75e8d8be900c2430",
+        "file": "chapter-c.fr.json",
+        "path": [
+          "C — Les habitants de Fennas Drúnin"
+        ],
+        "folder": "RMuAXeMYIfkgrbSC",
+        "kind": "adventure",
+        "name": "Les premiers pas"
+      },
+      {
+        "id": "7i6pVInWVCHeL6q5",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Marché"
+        ],
+        "folder": "SE7oZXCcNpJhfLo7",
+        "kind": "npc",
+        "name": "Dervan"
+      },
+      {
+        "id": "80884bd578e1724e",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Commerçants"
+        ],
+        "folder": "ITVDu62kmImRPA65",
+        "kind": "npc",
+        "name": "Garren"
+      },
+      {
+        "id": "81d3d1f5e1be1d7f",
+        "file": "chapter-i.fr.json",
+        "path": [
+          "I — La confrontation"
+        ],
+        "folder": "vomDLwhmTkOCFfRV",
+        "kind": "adventure",
+        "name": "1 — La confrontation"
+      },
+      {
+        "id": "8VximwbncyQORsOG",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Le Conseil"
+        ],
+        "folder": "qiyBcEQaAzdcecZf",
+        "kind": "npc",
+        "name": "Derbraugh"
+      },
+      {
+        "id": "8finBYOwWrIGrSoE",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Commerçants"
+        ],
+        "folder": "ITVDu62kmImRPA65",
+        "kind": "npc",
+        "name": "Amrill"
+      },
+      {
+        "id": "8xwtvkVvdJPulPLw",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Auberges et Tavernes"
+        ],
+        "folder": "DznGnryltMRpYFN8",
+        "kind": "npc",
+        "name": "Varic"
+      },
+      {
+        "id": "AOggmMt7FJLZdNLe",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Garde de la Rivière"
+        ],
+        "folder": "0JCRhg1e8INqc2ag",
+        "kind": "npc",
+        "name": "Thorlaven"
+      },
+      {
+        "id": "C03D6S1VJfWw1m7R",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Garde de la Rivière"
+        ],
+        "folder": "0JCRhg1e8INqc2ag",
+        "kind": "npc",
+        "name": "Nimric"
+      },
+      {
+        "id": "DTYJOkfwbwJK4Gto",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Campagnes et Environs"
+        ],
+        "folder": "eEisRyiqXc7KrVkS",
+        "kind": "npc",
+        "name": "Moryn"
+      },
+      {
+        "id": "GB0afMuuhlynHrtG",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Le Conseil"
+        ],
+        "folder": "qiyBcEQaAzdcecZf",
+        "kind": "npc",
+        "name": "Paetric"
+      },
+      {
+        "id": "GMtVtWTbPbsYr6IO",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Commerçants"
+        ],
+        "folder": "ITVDu62kmImRPA65",
+        "kind": "npc",
+        "name": "Folgrin"
+      },
+      {
+        "id": "GMvEeFWRazEFSrlw",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Les Bandits du Camp"
+        ],
+        "folder": "uwezYULBaFnKqVvO",
+        "kind": "npc",
+        "name": "Harek"
+      },
+      {
+        "id": "GkRVa4ZZ0lVXQSwo",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Commerçants"
+        ],
+        "folder": "ITVDu62kmImRPA65",
+        "kind": "npc",
+        "name": "Polendur"
+      },
+      {
+        "id": "HLKah0EVMVh92wsE",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Commerçants"
+        ],
+        "folder": "ITVDu62kmImRPA65",
+        "kind": "npc",
+        "name": "Maerwyn"
+      },
+      {
+        "id": "I69q2YSg2w1D4bux",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Le Conseil"
+        ],
+        "folder": "qiyBcEQaAzdcecZf",
+        "kind": "npc",
+        "name": "Andalyn"
+      },
+      {
+        "id": "IRBWDBsMV5QgideM",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Garde de la Rivière"
+        ],
+        "folder": "0JCRhg1e8INqc2ag",
+        "kind": "npc",
+        "name": "Calwen Rusk"
+      },
+      {
+        "id": "JmG2daIlXZhskFzv",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Campagnes et Environs"
+        ],
+        "folder": "eEisRyiqXc7KrVkS",
+        "kind": "npc",
+        "name": "Brennar Brévan"
+      },
+      {
+        "id": "Jv4kzO7d0HEgwUTW",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Campagnes et Environs"
+        ],
+        "folder": "eEisRyiqXc7KrVkS",
+        "kind": "npc",
+        "name": "Elda Renn"
+      },
+      {
+        "id": "L3yAsvAO37596Mss",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Les Bandits du Camp"
+        ],
+        "folder": "uwezYULBaFnKqVvO",
+        "kind": "npc",
+        "name": "Varn"
+      },
+      {
+        "id": "M6D6ZMtCFAh8oZmK",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Campagnes et Environs"
+        ],
+        "folder": "eEisRyiqXc7KrVkS",
+        "kind": "npc",
+        "name": "Arven Halden"
+      },
+      {
+        "id": "M6cW8HiEQ48VCDDl",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Campagnes et Environs"
+        ],
+        "folder": "eEisRyiqXc7KrVkS",
+        "kind": "npc",
+        "name": "Madel"
+      },
+      {
+        "id": "Ma30HFHFmZrZjVIn",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Commerçants"
+        ],
+        "folder": "ITVDu62kmImRPA65",
+        "kind": "npc",
+        "name": "Meren"
+      },
+      {
+        "id": "N8h8maF2U9WfLEYg",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Commerçants"
+        ],
+        "folder": "ITVDu62kmImRPA65",
+        "kind": "npc",
+        "name": "Miren"
+      },
+      {
+        "id": "OP3OlcEZ3mxwZxfI",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Les Bandits du Camp"
+        ],
+        "folder": "uwezYULBaFnKqVvO",
+        "kind": "npc",
+        "name": "Branoc"
+      },
+      {
+        "id": "Os1k67INvHow4z9u",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Commerçants"
+        ],
+        "folder": "ITVDu62kmImRPA65",
+        "kind": "npc",
+        "name": "Harlon"
+      },
+      {
+        "id": "OylCeho3LCQFffWv",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Auberges et Tavernes"
+        ],
+        "folder": "DznGnryltMRpYFN8",
+        "kind": "npc",
+        "name": "Lysa"
+      },
+      {
+        "id": "PvLwInoMLCXu31Zb",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Auberges et Tavernes"
+        ],
+        "folder": "DznGnryltMRpYFN8",
+        "kind": "npc",
+        "name": "Darron"
+      },
+      {
+        "id": "Q41Z7kPbLmTzvdLD",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Auberges et Tavernes"
+        ],
+        "folder": "DznGnryltMRpYFN8",
+        "kind": "npc",
+        "name": "Jossan"
+      },
+      {
+        "id": "QcJEb6pfZYcY2Jur",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Le Conseil"
+        ],
+        "folder": "qiyBcEQaAzdcecZf",
+        "kind": "npc",
+        "name": "Feagwin"
+      },
+      {
+        "id": "RDUsxLIfOc3ZJhRc",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Le Conseil"
+        ],
+        "folder": "qiyBcEQaAzdcecZf",
+        "kind": "npc",
+        "name": "Gundryk"
+      },
+      {
+        "id": "Sb9sVDVaetFk2zgt",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Auberges et Tavernes"
+        ],
+        "folder": "DznGnryltMRpYFN8",
+        "kind": "npc",
+        "name": "Tovan"
+      },
+      {
+        "id": "SsVfdaQW38FdtFCm",
+        "file": "reference.fr.json",
+        "path": [
+          "Annexes",
+          "Le Troisième Âge"
+        ],
+        "folder": "OHsBSVlkdzTcGtT1",
+        "kind": "reference",
+        "name": "Le Troisième Âge"
+      },
+      {
+        "id": "TP1Z48uUE66EaZIM",
+        "file": "reference.fr.json",
+        "path": [
+          "Annexes",
+          "Fennas Drúnin"
+        ],
+        "folder": "1C67FZueMLWddTLG",
+        "kind": "reference",
+        "name": "6 - Institutions et autres lieux de vie"
+      },
+      {
+        "id": "UVLFD2XJPUYFjjkH",
+        "file": "reference.fr.json",
+        "path": [
+          "Annexes",
+          "Fennas Drúnin"
+        ],
+        "folder": "1C67FZueMLWddTLG",
+        "kind": "reference",
+        "name": "3 - Auberges et lieux de rencontre"
+      },
+      {
+        "id": "XZi1m940OQ97y61I",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Le Conseil"
+        ],
+        "folder": "qiyBcEQaAzdcecZf",
+        "kind": "npc",
+        "name": "Euylrass"
+      },
+      {
+        "id": "ZJM6BfFfYYUNYbHl",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Garde de la Rivière"
+        ],
+        "folder": "0JCRhg1e8INqc2ag",
+        "kind": "npc",
+        "name": "Berethor"
+      },
+      {
+        "id": "a2b40cf4ab1c2b72",
+        "file": "chapter-f.fr.json",
+        "path": [
+          "F — Le Bosquet de Chênes"
+        ],
+        "folder": "OSw82oOY9B1mEgyO",
+        "kind": "adventure",
+        "name": "Le Bosquet de Chênes"
+      },
+      {
+        "id": "b9b3f3ad8cfb48fd",
+        "file": "chapter-b.fr.json",
+        "path": [
+          "B — Ceux qui arrivent à Fennas Drúnin"
+        ],
+        "folder": "WDDxIP4h4pFrz8CD",
+        "kind": "adventure",
+        "name": "Sur les routes de l’Angle"
+      },
+      {
+        "id": "bde5ab4fa86cefe0",
+        "file": "chapter-i.fr.json",
+        "path": [
+          "I — La confrontation"
+        ],
+        "folder": "vomDLwhmTkOCFfRV",
+        "kind": "adventure",
+        "name": "2 — Le dénouement"
+      },
+      {
+        "id": "bxrIOgCGFQ6CqXSb",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Commerçants"
+        ],
+        "folder": "ITVDu62kmImRPA65",
+        "kind": "npc",
+        "name": "Elwen"
+      },
+      {
+        "id": "cAYh9tEGeMKOcuUJ",
+        "file": "reference.fr.json",
+        "path": [
+          "Annexes",
+          "Fennas Drúnin"
+        ],
+        "folder": "1C67FZueMLWddTLG",
+        "kind": "reference",
+        "name": "4 - Commerces, ateliers et guildes"
+      },
+      {
+        "id": "cMjKTf5HDqxwlOKp",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Marché"
+        ],
+        "folder": "SE7oZXCcNpJhfLo7",
+        "kind": "npc",
+        "name": "Mera Vann"
+      },
+      {
+        "id": "cVSuBta2wM7D17QR",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Garde de la Rivière"
+        ],
+        "folder": "0JCRhg1e8INqc2ag",
+        "kind": "npc",
+        "name": "Aldren"
+      },
+      {
+        "id": "d2dfc8e09dcb8932",
+        "file": "chapter-d.fr.json",
+        "path": [
+          "D - Le Marché"
+        ],
+        "folder": "bCueCZwvmFPGNXFY",
+        "kind": "adventure",
+        "name": "Le Marché"
+      },
+      {
+        "id": "d368fe223f621153",
+        "file": "chapter-a.fr.json",
+        "path": [
+          "A — Introduction"
+        ],
+        "folder": "eRcZSp0UF42YAsqE",
+        "kind": "adventure",
+        "name": "1 — Introduction et présentation du module"
+      },
+      {
+        "id": "dTh8SxIH3Kf6bnUp",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Le Conseil"
+        ],
+        "folder": "qiyBcEQaAzdcecZf",
+        "kind": "npc",
+        "name": "Lorrial"
+      },
+      {
+        "id": "f67gMaFHP698Ud4R",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Marché"
+        ],
+        "folder": "SE7oZXCcNpJhfLo7",
+        "kind": "npc",
+        "name": "Maelric"
+      },
+      {
+        "id": "f7808677ea30599c",
+        "file": "chapter-g.fr.json",
+        "path": [
+          "G — Un retard inhabituel"
+        ],
+        "folder": "pwpxwsT8VjXPnrsa",
+        "kind": "adventure",
+        "name": "Un retard inhabituel"
+      },
+      {
+        "id": "fA99FDMa016dF2A8",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Les Bandits du Camp"
+        ],
+        "folder": "uwezYULBaFnKqVvO",
+        "kind": "npc",
+        "name": "Galdren"
+      },
+      {
+        "id": "gbmQuMI1vyl23eQh",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Auberges et Tavernes"
+        ],
+        "folder": "DznGnryltMRpYFN8",
+        "kind": "npc",
+        "name": "Orren"
+      },
+      {
+        "id": "gjbw7fQGC9eWACeT",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Marché"
+        ],
+        "folder": "SE7oZXCcNpJhfLo7",
+        "kind": "npc",
+        "name": "Eric"
+      },
+      {
+        "id": "hBlHpWatB8eTAhcT",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Garde de la Rivière"
+        ],
+        "folder": "0JCRhg1e8INqc2ag",
+        "kind": "npc",
+        "name": "Caradoc"
+      },
+      {
+        "id": "jahUReOvrWDuUktx",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Commerçants"
+        ],
+        "folder": "ITVDu62kmImRPA65",
+        "kind": "npc",
+        "name": "Mael"
+      },
+      {
+        "id": "l6fxMZVT12iy6MZK",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Marché"
+        ],
+        "folder": "SE7oZXCcNpJhfLo7",
+        "kind": "npc",
+        "name": "Edrin Vale"
+      },
+      {
+        "id": "n3WrMmIHv8cN7Lit",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Garde de la Rivière"
+        ],
+        "folder": "0JCRhg1e8INqc2ag",
+        "kind": "npc",
+        "name": "Marden"
+      },
+      {
+        "id": "pGoUcqM5jHfAc1SD",
+        "file": "reference.fr.json",
+        "path": [
+          "Annexes",
+          "Points d'expérience et progression"
+        ],
+        "folder": "geK6MshCJo66heKp",
+        "kind": "reference",
+        "name": "Passages de niveaux"
+      },
+      {
+        "id": "qrryJ3FeAHNaapwg",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Marché"
+        ],
+        "folder": "SE7oZXCcNpJhfLo7",
+        "kind": "npc",
+        "name": "Calven"
+      },
+      {
+        "id": "sWvY7dMS2TsIWOFD",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Auberges et Tavernes"
+        ],
+        "folder": "DznGnryltMRpYFN8",
+        "kind": "npc",
+        "name": "Calder Venn"
+      },
+      {
+        "id": "spxh8TJGVH3OJxni",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Auberges et Tavernes"
+        ],
+        "folder": "DznGnryltMRpYFN8",
+        "kind": "npc",
+        "name": "Jayelle"
+      },
+      {
+        "id": "tbofJxc9sIxCsGUH",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Auberges et Tavernes"
+        ],
+        "folder": "DznGnryltMRpYFN8",
+        "kind": "npc",
+        "name": "Pel"
+      },
+      {
+        "id": "u5zKg8v39q2GXcQ6",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Campagnes et Environs"
+        ],
+        "folder": "eEisRyiqXc7KrVkS",
+        "kind": "npc",
+        "name": "Deren"
+      },
+      {
+        "id": "uFJtFkxuiuK4eq4L",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Auberges et Tavernes"
+        ],
+        "folder": "DznGnryltMRpYFN8",
+        "kind": "npc",
+        "name": "Selric"
+      },
+      {
+        "id": "v8QbvV7d1FQArqcx",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Commerçants"
+        ],
+        "folder": "ITVDu62kmImRPA65",
+        "kind": "npc",
+        "name": "Descarr"
+      },
+      {
+        "id": "vppf3BLynOHBttbG",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Le Conseil"
+        ],
+        "folder": "qiyBcEQaAzdcecZf",
+        "kind": "npc",
+        "name": "Hirdan"
+      },
+      {
+        "id": "xgRcdgWeRLl5ahzr",
+        "file": "reference.fr.json",
+        "path": [
+          "Annexes",
+          "Fennas Drúnin"
+        ],
+        "folder": "1C67FZueMLWddTLG",
+        "kind": "reference",
+        "name": "2 - Portes, rues et espaces publics"
+      },
+      {
+        "id": "yHlcG0Cbit7l5TAh",
+        "file": "reference.fr.json",
+        "path": [
+          "Annexes",
+          "Fennas Drúnin"
+        ],
+        "folder": "1C67FZueMLWddTLG",
+        "kind": "reference",
+        "name": "1 - Fennas Drúnin : présentation générale"
+      },
+      {
+        "id": "z72BQ2umGJknFO4O",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Campagnes et Environs"
+        ],
+        "folder": "eEisRyiqXc7KrVkS",
+        "kind": "npc",
+        "name": "Meric Dannel"
+      },
+      {
+        "id": "zUCqdOGyFjHpmxxE",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Marché"
+        ],
+        "folder": "SE7oZXCcNpJhfLo7",
+        "kind": "npc",
+        "name": "Mareth"
+      },
+      {
+        "id": "f3f7ca853ecb961a",
+        "file": "chapter-a.fr.json",
+        "path": [
+          "A — Introduction"
+        ],
+        "folder": "eRcZSp0UF42YAsqE",
+        "kind": "adventure",
+        "name": "Guide d’installation et de configuration de MERP-UI"
+      }
+    ],
+    "en": [
+      {
+        "id": "07de983b22b25b76",
+        "file": "chapter-e.en.json",
+        "path": [
+          "E — The Battle Standard"
+        ],
+        "folder": "su6meWdVcR6FN5M3",
+        "kind": "adventure",
+        "name": "E.0 — The Battle Standard"
+      },
+      {
+        "id": "9sc1v0Tf6KHiagdu",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Inns and Taverns"
+        ],
+        "folder": "TLBZMbQoebY7f4u3",
+        "kind": "npc",
+        "name": "Maron"
+      },
+      {
+        "id": "0a4d8f26ee362f7a",
+        "file": "chapter-a.en.json",
+        "path": [
+          "A — Introduction"
+        ],
+        "folder": "eRcZSp0UF42YAsqE",
+        "kind": "adventure",
+        "name": "2 — Outline of the MERP-RMU Introductory Adventure"
+      },
+      {
+        "id": "xd7xq35LwLoudFp6",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "The Council"
+        ],
+        "folder": "0EecFeNZQiOGr7j4",
+        "kind": "npc",
+        "name": "Nellanne"
+      },
+      {
+        "id": "JtzfR7m3TIAIuk2B",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "River Guard"
+        ],
+        "folder": "2rcm6D4vXMa7jV8G",
+        "kind": "npc",
+        "name": "Halwen"
+      },
+      {
+        "id": "1Oasnt4gsjyZp4RR",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Inns and Taverns"
+        ],
+        "folder": "TLBZMbQoebY7f4u3",
+        "kind": "npc",
+        "name": "Corvin"
+      },
+      {
+        "id": "KlwWoggPwgsviOhC",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Merchants"
+        ],
+        "folder": "BhIvKfemMRnomK9y",
+        "kind": "npc",
+        "name": "Turwol"
+      },
+      {
+        "id": "3403b92a0709d345",
+        "file": "chapter-h.en.json",
+        "path": [
+          "H — On Toran’s Trail"
+        ],
+        "folder": "oo5mOGrdIAR4ZxlK",
+        "kind": "adventure",
+        "name": "On Toran’s Trail"
+      },
+      {
+        "id": "jlPIjOYWhEM4Jfyx",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "The Camp Bandits"
+        ],
+        "folder": "OOS6vYrNJALOQiqZ",
+        "kind": "npc",
+        "name": "Keldan"
+      },
+      {
+        "id": "eGMdLdgBUXmzWOae",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Inns and Taverns"
+        ],
+        "folder": "TLBZMbQoebY7f4u3",
+        "kind": "npc",
+        "name": "Edric Halwen"
+      },
+      {
+        "id": "3tJA3wFqZjHtMISI",
+        "file": "chapter-i.en.json",
+        "path": [
+          "J - Conclusion"
+        ],
+        "folder": "pMMtqtcZoShyNL5U",
+        "kind": "adventure",
+        "name": "Conclusion"
+      },
+      {
+        "id": "xDNeMBFtXTOW4KKI",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "The Council"
+        ],
+        "folder": "0EecFeNZQiOGr7j4",
+        "kind": "npc",
+        "name": "Corvan"
+      },
+      {
+        "id": "4f7ad8b686089392",
+        "file": "chapter-a.en.json",
+        "path": [
+          "A — Introduction"
+        ],
+        "folder": "eRcZSp0UF42YAsqE",
+        "kind": "adventure",
+        "name": "3 — Distribution and Architecture"
+      },
+      {
+        "id": "4nW7tsf591ROURLx",
+        "file": "reference.en.json",
+        "path": [
+          "Appendices",
+          "The Angle"
+        ],
+        "folder": "akdCPdRo9V8RHccJ",
+        "kind": "reference",
+        "name": "The Angle"
+      },
+      {
+        "id": "126d27fa890a6fd9",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "River Guard"
+        ],
+        "folder": "2rcm6D4vXMa7jV8G",
+        "kind": "npc",
+        "name": "Roderic"
+      },
+      {
+        "id": "N6zwjwdr4Jx0OU1S",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Countryside and Surroundings"
+        ],
+        "folder": "Fzft0J9vXtr03VO1",
+        "kind": "npc",
+        "name": "Bredan"
+      },
+      {
+        "id": "666K7VQx86PbeBSl",
+        "file": "reference.en.json",
+        "path": [
+          "Appendices",
+          "Fennas Drúnin"
+        ],
+        "folder": "1C67FZueMLWddTLG",
+        "kind": "reference",
+        "name": "5 - Stables and Service Establishments"
+      },
+      {
+        "id": "75e8d8be900c2430",
+        "file": "chapter-c.en.json",
+        "path": [
+          "C — The Inhabitants of Fennas Drúnin"
+        ],
+        "folder": "RMuAXeMYIfkgrbSC",
+        "kind": "adventure",
+        "name": "The First Steps"
+      },
+      {
+        "id": "aOduzjxuyZ71ukgu",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Market"
+        ],
+        "folder": "Oo5nrsSCkDSjruuI",
+        "kind": "npc",
+        "name": "Dervan"
+      },
+      {
+        "id": "0RUPuE9yJEuzvdsH",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Merchants"
+        ],
+        "folder": "BhIvKfemMRnomK9y",
+        "kind": "npc",
+        "name": "Garren"
+      },
+      {
+        "id": "81d3d1f5e1be1d7f",
+        "file": "chapter-i.en.json",
+        "path": [
+          "I — The Confrontation"
+        ],
+        "folder": "vomDLwhmTkOCFfRV",
+        "kind": "adventure",
+        "name": "1 — The Confrontation"
+      },
+      {
+        "id": "NoRHHGeGcRQH62KQ",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "The Council"
+        ],
+        "folder": "0EecFeNZQiOGr7j4",
+        "kind": "npc",
+        "name": "Derbraugh"
+      },
+      {
+        "id": "qcNFmOs2u6D8o0ed",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Merchants"
+        ],
+        "folder": "BhIvKfemMRnomK9y",
+        "kind": "npc",
+        "name": "Amrill"
+      },
+      {
+        "id": "WOAaFmivPqMh71MS",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Inns and Taverns"
+        ],
+        "folder": "TLBZMbQoebY7f4u3",
+        "kind": "npc",
+        "name": "Varic"
+      },
+      {
+        "id": "R3zDXep6jap1BJEd",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "River Guard"
+        ],
+        "folder": "2rcm6D4vXMa7jV8G",
+        "kind": "npc",
+        "name": "Thorlaven"
+      },
+      {
+        "id": "xPaq1x9MEytdPArv",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "River Guard"
+        ],
+        "folder": "2rcm6D4vXMa7jV8G",
+        "kind": "npc",
+        "name": "Nimric"
+      },
+      {
+        "id": "CsC2kVWNPguSwDIr",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Countryside and Surroundings"
+        ],
+        "folder": "Fzft0J9vXtr03VO1",
+        "kind": "npc",
+        "name": "Moryn"
+      },
+      {
+        "id": "RTzt9qAc8qxAB0H8",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "The Council"
+        ],
+        "folder": "0EecFeNZQiOGr7j4",
+        "kind": "npc",
+        "name": "Paetric"
+      },
+      {
+        "id": "8gboOFRgeukygXlY",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Merchants"
+        ],
+        "folder": "BhIvKfemMRnomK9y",
+        "kind": "npc",
+        "name": "Folgrin"
+      },
+      {
+        "id": "43U82N8WRkpgGhiL",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "The Camp Bandits"
+        ],
+        "folder": "OOS6vYrNJALOQiqZ",
+        "kind": "npc",
+        "name": "Harek"
+      },
+      {
+        "id": "HFP7hhC4hsrmz4wB",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Merchants"
+        ],
+        "folder": "BhIvKfemMRnomK9y",
+        "kind": "npc",
+        "name": "Polendur"
+      },
+      {
+        "id": "Cl1hpoYATf02BEBC",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Merchants"
+        ],
+        "folder": "BhIvKfemMRnomK9y",
+        "kind": "npc",
+        "name": "Maerwyn"
+      },
+      {
+        "id": "0dPFPoHtT5bdwqoy",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "The Council"
+        ],
+        "folder": "0EecFeNZQiOGr7j4",
+        "kind": "npc",
+        "name": "Andalyn"
+      },
+      {
+        "id": "t3xM0PNVK1EP2w5z",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "River Guard"
+        ],
+        "folder": "2rcm6D4vXMa7jV8G",
+        "kind": "npc",
+        "name": "Calwen Rusk"
+      },
+      {
+        "id": "ib0wwpbDbtfcmaEW",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Countryside and Surroundings"
+        ],
+        "folder": "Fzft0J9vXtr03VO1",
+        "kind": "npc",
+        "name": "Brennar Brévan"
+      },
+      {
+        "id": "a687be9a64bd01a0",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Countryside and Surroundings"
+        ],
+        "folder": "Fzft0J9vXtr03VO1",
+        "kind": "npc",
+        "name": "Elda Renn"
+      },
+      {
+        "id": "clV5EH3fjMQfyv49",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "The Camp Bandits"
+        ],
+        "folder": "OOS6vYrNJALOQiqZ",
+        "kind": "npc",
+        "name": "Varn"
+      },
+      {
+        "id": "5skDkcs77pdKiFBv",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Countryside and Surroundings"
+        ],
+        "folder": "Fzft0J9vXtr03VO1",
+        "kind": "npc",
+        "name": "Arven Halden"
+      },
+      {
+        "id": "ogEBDVtIHwpsJarY",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Countryside and Surroundings"
+        ],
+        "folder": "Fzft0J9vXtr03VO1",
+        "kind": "npc",
+        "name": "Madel"
+      },
+      {
+        "id": "fZo23n2fRGWHmLMR",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Merchants"
+        ],
+        "folder": "BhIvKfemMRnomK9y",
+        "kind": "npc",
+        "name": "Meren"
+      },
+      {
+        "id": "zCLUv2Lwp4d9gEMy",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Merchants"
+        ],
+        "folder": "BhIvKfemMRnomK9y",
+        "kind": "npc",
+        "name": "Miren"
+      },
+      {
+        "id": "hM8e1I2aZFOHfUWh",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "The Camp Bandits"
+        ],
+        "folder": "OOS6vYrNJALOQiqZ",
+        "kind": "npc",
+        "name": "Branoc"
+      },
+      {
+        "id": "QNoIwYYFzVDDVSyH",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Merchants"
+        ],
+        "folder": "BhIvKfemMRnomK9y",
+        "kind": "npc",
+        "name": "Harlon"
+      },
+      {
+        "id": "d5plr38C2X2gdmMD",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Inns and Taverns"
+        ],
+        "folder": "TLBZMbQoebY7f4u3",
+        "kind": "npc",
+        "name": "Lysa"
+      },
+      {
+        "id": "wKuldrAtXCvWPpf3",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Inns and Taverns"
+        ],
+        "folder": "TLBZMbQoebY7f4u3",
+        "kind": "npc",
+        "name": "Darron"
+      },
+      {
+        "id": "oF89o8DuQ07Xvs9G",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Inns and Taverns"
+        ],
+        "folder": "TLBZMbQoebY7f4u3",
+        "kind": "npc",
+        "name": "Jossan"
+      },
+      {
+        "id": "9fIL20UH5SOoDFEW",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "The Council"
+        ],
+        "folder": "0EecFeNZQiOGr7j4",
+        "kind": "npc",
+        "name": "Feagwin"
+      },
+      {
+        "id": "1zRapgtIgj5Z2FFp",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "The Council"
+        ],
+        "folder": "0EecFeNZQiOGr7j4",
+        "kind": "npc",
+        "name": "Gundryk"
+      },
+      {
+        "id": "nLlB4eV4h45qKvRU",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Inns and Taverns"
+        ],
+        "folder": "TLBZMbQoebY7f4u3",
+        "kind": "npc",
+        "name": "Tovan"
+      },
+      {
+        "id": "SsVfdaQW38FdtFCm",
+        "file": "reference.en.json",
+        "path": [
+          "Appendices",
+          "The Third Age"
+        ],
+        "folder": "725b8d156fed073a",
+        "kind": "reference",
+        "name": "The Third Age"
+      },
+      {
+        "id": "TP1Z48uUE66EaZIM",
+        "file": "reference.en.json",
+        "path": [
+          "Appendices",
+          "Fennas Drúnin"
+        ],
+        "folder": "1C67FZueMLWddTLG",
+        "kind": "reference",
+        "name": "6 - Institutions and Other Places of Daily Life"
+      },
+      {
+        "id": "UVLFD2XJPUYFjjkH",
+        "file": "reference.en.json",
+        "path": [
+          "Appendices",
+          "Fennas Drúnin"
+        ],
+        "folder": "1C67FZueMLWddTLG",
+        "kind": "reference",
+        "name": "3 - Inns and Meeting Places"
+      },
+      {
+        "id": "J33ssTpo0qaF8qzu",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "The Council"
+        ],
+        "folder": "0EecFeNZQiOGr7j4",
+        "kind": "npc",
+        "name": "Euylrass"
+      },
+      {
+        "id": "wlIXFxPCzOKhh302",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "River Guard"
+        ],
+        "folder": "2rcm6D4vXMa7jV8G",
+        "kind": "npc",
+        "name": "Berethor"
+      },
+      {
+        "id": "a2b40cf4ab1c2b72",
+        "file": "chapter-f.en.json",
+        "path": [
+          "F — The Oak Grove"
+        ],
+        "folder": "OSw82oOY9B1mEgyO",
+        "kind": "adventure",
+        "name": "The Oak Grove Inn"
+      },
+      {
+        "id": "b9b3f3ad8cfb48fd",
+        "file": "chapter-b.en.json",
+        "path": [
+          "B — Those Arriving in Fennas Drúnin"
+        ],
+        "folder": "WDDxIP4h4pFrz8CD",
+        "kind": "adventure",
+        "name": "On the Roads of the Angle"
+      },
+      {
+        "id": "bde5ab4fa86cefe0",
+        "file": "chapter-i.en.json",
+        "path": [
+          "I — The Confrontation"
+        ],
+        "folder": "vomDLwhmTkOCFfRV",
+        "kind": "adventure",
+        "name": "2 — The Aftermath"
+      },
+      {
+        "id": "jCjzdFvIbEzMRsqK",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Merchants"
+        ],
+        "folder": "BhIvKfemMRnomK9y",
+        "kind": "npc",
+        "name": "Elwen"
+      },
+      {
+        "id": "cAYh9tEGeMKOcuUJ",
+        "file": "reference.en.json",
+        "path": [
+          "Appendices",
+          "Fennas Drúnin"
+        ],
+        "folder": "1C67FZueMLWddTLG",
+        "kind": "reference",
+        "name": "4 - Shops, Workshops and Guilds"
+      },
+      {
+        "id": "GWNnRzkAmWXxLqOZ",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Market"
+        ],
+        "folder": "Oo5nrsSCkDSjruuI",
+        "kind": "npc",
+        "name": "Mera Vann"
+      },
+      {
+        "id": "vYXA3GujdUmPPEj0",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "River Guard"
+        ],
+        "folder": "2rcm6D4vXMa7jV8G",
+        "kind": "npc",
+        "name": "Aldren"
+      },
+      {
+        "id": "d2dfc8e09dcb8932",
+        "file": "chapter-d.en.json",
+        "path": [
+          "D - The Market"
+        ],
+        "folder": "bCueCZwvmFPGNXFY",
+        "kind": "adventure",
+        "name": "The Market"
+      },
+      {
+        "id": "d368fe223f621153",
+        "file": "chapter-a.en.json",
+        "path": [
+          "A — Introduction"
+        ],
+        "folder": "eRcZSp0UF42YAsqE",
+        "kind": "adventure",
+        "name": "1 — Introduction and Presentation of the Module"
+      },
+      {
+        "id": "ffN3umcHPFhBRHRi",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "The Council"
+        ],
+        "folder": "0EecFeNZQiOGr7j4",
+        "kind": "npc",
+        "name": "Lorrial"
+      },
+      {
+        "id": "HVAAX8sidLzADNDT",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Market"
+        ],
+        "folder": "Oo5nrsSCkDSjruuI",
+        "kind": "npc",
+        "name": "Maelric"
+      },
+      {
+        "id": "f7808677ea30599c",
+        "file": "chapter-g.en.json",
+        "path": [
+          "G — An Unusual Delay"
+        ],
+        "folder": "pwpxwsT8VjXPnrsa",
+        "kind": "adventure",
+        "name": "An Unusual Delay"
+      },
+      {
+        "id": "9fspnREM8MV6cQFT",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "The Camp Bandits"
+        ],
+        "folder": "OOS6vYrNJALOQiqZ",
+        "kind": "npc",
+        "name": "Galdren"
+      },
+      {
+        "id": "Lf6eLAGAHFjn6ikA",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Inns and Taverns"
+        ],
+        "folder": "TLBZMbQoebY7f4u3",
+        "kind": "npc",
+        "name": "Orren"
+      },
+      {
+        "id": "Tnu54REdZdKIUEkB",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Market"
+        ],
+        "folder": "Oo5nrsSCkDSjruuI",
+        "kind": "npc",
+        "name": "Eric"
+      },
+      {
+        "id": "v7EtHzUf4g67oZwK",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "River Guard"
+        ],
+        "folder": "2rcm6D4vXMa7jV8G",
+        "kind": "npc",
+        "name": "Caradoc"
+      },
+      {
+        "id": "1Ubj0pk8vVxAgXOB",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Merchants"
+        ],
+        "folder": "BhIvKfemMRnomK9y",
+        "kind": "npc",
+        "name": "Mael"
+      },
+      {
+        "id": "6kmhJA1D73R3SHp6",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Market"
+        ],
+        "folder": "Oo5nrsSCkDSjruuI",
+        "kind": "npc",
+        "name": "Edrin Vale"
+      },
+      {
+        "id": "YlzKEyJoo2mJM560",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "River Guard"
+        ],
+        "folder": "2rcm6D4vXMa7jV8G",
+        "kind": "npc",
+        "name": "Marden"
+      },
+      {
+        "id": "pGoUcqM5jHfAc1SD",
+        "file": "reference.en.json",
+        "path": [
+          "Appendices",
+          "Experience Points and Advancement"
+        ],
+        "folder": "geK6MshCJo66heKp",
+        "kind": "reference",
+        "name": "Levelling Up"
+      },
+      {
+        "id": "OyvQ2iS9zA7HPE2t",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Market"
+        ],
+        "folder": "Oo5nrsSCkDSjruuI",
+        "kind": "npc",
+        "name": "Calven"
+      },
+      {
+        "id": "uGJQKjbAdRIVcREA",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Inns and Taverns"
+        ],
+        "folder": "TLBZMbQoebY7f4u3",
+        "kind": "npc",
+        "name": "Calder Venn"
+      },
+      {
+        "id": "BE5yiUMhF7mfjnDy",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Inns and Taverns"
+        ],
+        "folder": "TLBZMbQoebY7f4u3",
+        "kind": "npc",
+        "name": "Jayelle"
+      },
+      {
+        "id": "aEYPyaQlwlPsNxe8",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Inns and Taverns"
+        ],
+        "folder": "TLBZMbQoebY7f4u3",
+        "kind": "npc",
+        "name": "Pel"
+      },
+      {
+        "id": "ai92pnVrS0KDfcmH",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Countryside and Surroundings"
+        ],
+        "folder": "Fzft0J9vXtr03VO1",
+        "kind": "npc",
+        "name": "Deren"
+      },
+      {
+        "id": "gkf1O1jLV04Vqqqn",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Inns and Taverns"
+        ],
+        "folder": "TLBZMbQoebY7f4u3",
+        "kind": "npc",
+        "name": "Selric"
+      },
+      {
+        "id": "jjne6T9C1maFbTHU",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Merchants"
+        ],
+        "folder": "BhIvKfemMRnomK9y",
+        "kind": "npc",
+        "name": "Descarr"
+      },
+      {
+        "id": "UpZ442GEl5c16QYM",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "The Council"
+        ],
+        "folder": "0EecFeNZQiOGr7j4",
+        "kind": "npc",
+        "name": "Hirdan"
+      },
+      {
+        "id": "xgRcdgWeRLl5ahzr",
+        "file": "reference.en.json",
+        "path": [
+          "Appendices",
+          "Fennas Drúnin"
+        ],
+        "folder": "1C67FZueMLWddTLG",
+        "kind": "reference",
+        "name": "2 - Gates, Streets and Public Spaces"
+      },
+      {
+        "id": "yHlcG0Cbit7l5TAh",
+        "file": "reference.en.json",
+        "path": [
+          "Appendices",
+          "Fennas Drúnin"
+        ],
+        "folder": "1C67FZueMLWddTLG",
+        "kind": "reference",
+        "name": "1 - Fennas Drúnin: General Overview"
+      },
+      {
+        "id": "Yocij5VjGdnHsYoZ",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Countryside and Surroundings"
+        ],
+        "folder": "Fzft0J9vXtr03VO1",
+        "kind": "npc",
+        "name": "Meric Dannel"
+      },
+      {
+        "id": "GLmj2MkumJIIJHy4",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Market"
+        ],
+        "folder": "Oo5nrsSCkDSjruuI",
+        "kind": "npc",
+        "name": "Mareth"
+      }
+    ]
+  },
+  "counts": {
+    "fr": {
+      "actors": 65,
+      "journals": 87,
+      "pages": 922,
+      "scenes": 3,
+      "items": 7
+    },
+    "en": {
+      "actors": 65,
+      "journals": 86,
+      "pages": 921,
+      "scenes": 3,
+      "items": 7
+    }
+  },
+  "scenes": {
+    "fr": [
+      "scenes/bandits-camp.fr.json",
+      "scenes/welcome.fr.json",
+      "scenes/fennas-drunin.fr.json"
+    ],
+    "en": [
+      "scenes/bandits-camp.en.json",
+      "scenes/welcome.en.json",
+      "scenes/fennas-drunin.en.json"
+    ]
+  },
+  "items": {
+    "fr": "items.fr.json",
+    "en": "items.en.json"
+  }
+}

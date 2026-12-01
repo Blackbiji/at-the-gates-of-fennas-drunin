@@ -1,0 +1,142 @@
+{
+  "module": "at-the-gates-of-fennas-drunin",
+  "version": "0.1.11",
+  "reference": "User-approved naming for images 3–14 from French Word",
+  "language_policy": "One World locale, one set of shared images for VF and VO.",
+  "image9_note": "image9 retains the technical Word name at the explicit request of the user.",
+  "portrait_policy": "Roderic, Caradoc and Halwen are stored under assets/portraits/NPCS/ for future Actor/Journal reuse without duplicated images.",
+  "illustrations": [
+    {
+      "word_file": "image3.png",
+      "word_paragraph_index": 138,
+      "name_fr": "Carte de l’Angle",
+      "name_en": "Map of the Angle",
+      "asset": "assets/images/Carte_de_l_Angle.webp",
+      "old_asset": "assets/images/chapter-b-138.webp",
+      "origin": "original Chapter B asset derived from Word image3.png",
+      "bytes": 98520,
+      "validated": "user-provided caption"
+    },
+    {
+      "word_file": "image4.jpg",
+      "word_paragraph_index": 183,
+      "name_fr": "Choisir sa Race",
+      "name_en": "Choosing Your Race",
+      "asset": "assets/images/Choisir_sa_Race.webp",
+      "old_asset": "assets/images/chapter-b-183.webp",
+      "origin": "original Chapter B asset derived from Word image4.jpg",
+      "bytes": 74178,
+      "validated": "user-provided caption"
+    },
+    {
+      "word_file": "image5.png",
+      "word_paragraph_index": 264,
+      "name_fr": "Enclos à moutons",
+      "name_en": "Sheep enclosure",
+      "asset": "assets/images/Enclos_a_moutons.webp",
+      "old_asset": "assets/images/chapter-b-264.webp",
+      "origin": "original Chapter B asset derived from Word image5.png",
+      "bytes": 88158,
+      "validated": "user-provided caption"
+    },
+    {
+      "word_file": "image6.jpeg",
+      "word_paragraph_index": 277,
+      "name_fr": "Arrivée au Garde-Porte",
+      "name_en": "Arrival at the Gatekeep",
+      "asset": "assets/images/Arrivee_au_Garde-Porte.webp",
+      "old_asset": "assets/images/chapter-b-277.webp",
+      "origin": "user-supplied Le Garde-Porte source; same composition as Word image6.jpeg",
+      "bytes": 98558,
+      "validated": "user-provided caption"
+    },
+    {
+      "word_file": "image7.png",
+      "word_paragraph_index": 304,
+      "name_fr": "Réserve des Points de Développement",
+      "name_en": "Development Point Reserve",
+      "asset": "assets/images/Reserve_des_Points_de_Developpement.webp",
+      "old_asset": "assets/images/chapter-b-304.webp",
+      "origin": "original Chapter B asset derived from Word image7.png",
+      "bytes": 47220,
+      "validated": "user-provided caption"
+    },
+    {
+      "word_file": "image8.png",
+      "word_paragraph_index": 317,
+      "name_fr": "Déverrouillage",
+      "name_en": "Unlocking",
+      "asset": "assets/images/Deverrouillage.webp",
+      "old_asset": "assets/images/chapter-b-317.webp",
+      "origin": "original Chapter B asset derived from Word image8.png",
+      "bytes": 12126,
+      "validated": "user-provided caption"
+    },
+    {
+      "word_file": "image9.png",
+      "word_paragraph_index": 320,
+      "name_fr": "image9",
+      "name_en": "image9",
+      "asset": "assets/images/image9.webp",
+      "old_asset": "assets/images/chapter-b-320.webp",
+      "origin": "original Chapter B asset derived from Word image9.png",
+      "bytes": 7898,
+      "validated": "leave source image9 name unchanged as requested"
+    },
+    {
+      "word_file": "image10.png",
+      "word_paragraph_index": 326,
+      "name_fr": "Connaissances",
+      "name_en": "Lore",
+      "asset": "assets/images/Connaissances.webp",
+      "old_asset": "assets/images/chapter-b-326.webp",
+      "origin": "original Chapter B asset derived from Word image10.png",
+      "bytes": 25922,
+      "validated": "user-provided caption"
+    },
+    {
+      "word_file": "image11.png",
+      "word_paragraph_index": 354,
+      "name_fr": "Les 3 Gardes de la Rivière au Garde-Porte",
+      "name_en": "The three River Guards at the Gatekeep",
+      "asset": "assets/images/Les_3_Gardes_de_la_Riviere_au_Garde-Porte.webp",
+      "old_asset": "assets/images/chapter-b-354.webp",
+      "origin": "original Chapter B asset derived from Word image11.png",
+      "bytes": 93742,
+      "validated": "user-provided caption"
+    },
+    {
+      "word_file": "image12.png",
+      "word_paragraph_index": 437,
+      "name_fr": "Roderic",
+      "name_en": "Roderic",
+      "asset": "assets/portraits/NPCS/roderic.webp",
+      "old_asset": "assets/images/chapter-b-437.webp",
+      "origin": "original Chapter B asset derived from Word image12.png",
+      "bytes": 69862,
+      "validated": "user-provided caption"
+    },
+    {
+      "word_file": "image13.png",
+      "word_paragraph_index": 443,
+      "name_fr": "Caradoc",
+      "name_en": "Caradoc",
+      "asset": "assets/portraits/NPCS/caradoc.webp",
+      "old_asset": "assets/images/chapter-b-443.webp",
+      "origin": "original Chapter B asset derived from Word image13.png",
+      "bytes": 66638,
+      "validated": "user-provided caption"
+    },
+    {
+      "word_file": "image14.png",
+      "word_paragraph_index": 448,
+      "name_fr": "Halwen",
+      "name_en": "Halwen",
+      "asset": "assets/portraits/NPCS/halwen.webp",
+      "old_asset": "assets/images/chapter-b-448.webp",
+      "origin": "original Chapter B asset derived from Word image14.png",
+      "bytes": 63770,
+      "validated": "user-provided caption"
+    }
+  ]
+}

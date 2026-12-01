@@ -1,0 +1,35 @@
+{
+  "id": "at-the-gates-of-fennas-drunin",
+  "title": "At the Gates of Fennas Drúnin",
+  "description": "French or English MERP-ui/RMU introductory adventure. One language per World: updated VF World, 65 NPC Actors, 64 NPC Journals, 3 native V14 scenes and 7 investigation Items.",
+  "version": "0.1.31",
+  "authors": [
+    {
+      "name": "Jean-Brice Gayet"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "esmodules": [
+    "scripts/gates-pilot.js"
+  ],
+  "styles": [
+    "styles/gates-pilot.css"
+  ],
+  "relationships": {
+    "requires": [
+      {
+        "id": "merp-ui",
+        "type": "module",
+        "reason": "The adventure uses the MERP-ui adaptation and presentation."
+      }
+    ]
+  },
+  "system": [
+    "rmu"
+  ],
+  "license": "NOTICE.md",
+  "readme": "README.md"
+}

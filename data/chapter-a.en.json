@@ -1,0 +1,494 @@
+{
+  "version": "0.1.27",
+  "language": "en",
+  "folderNames": [
+    "F — The Oak Grove",
+    "C — The Inhabitants of Fennas Drúnin",
+    "B — Those Arriving in Fennas Drúnin",
+    "Appendices",
+    "D - The Market",
+    "A — Introduction",
+    "H — On Toran’s Trail",
+    "J - Conclusion",
+    "G — An Unusual Delay",
+    "E — The Battle Standard",
+    "I — The Confrontation"
+  ],
+  "folderRootName": null,
+  "journals": [
+    {
+      "_id": "0a4d8f26ee362f7a",
+      "name": "2 — Outline of the MERP-RMU Introductory Adventure",
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "at-the-gates-of-fennas-drunin": {
+          "chapter": "A",
+          "locale": "en",
+          "source": "user-word-2026-11-22",
+          "managed": true,
+          "section": "A.2"
+        }
+      },
+      "sort": 200000,
+      "pages": [
+        {
+          "_id": "6943f864e67c1a50",
+          "name": "A.2 — Scenario Outline",
+          "type": "text",
+          "text": {
+            "format": 1,
+            "content": "<section class=\"gates-chapter-a\" data-gates-secret-layout=\"0.1.8\" data-section=\"A.2\" lang=\"en\"><p>The following outline presents the main stages of the adventure, from <strong>guided character creation</strong> to the characters' first genuine investigation and their search for Toran in the countryside surrounding <strong>Fennas Drúnin</strong>. The characters gradually take shape during their journey along the roads of the Angle, complete their creation on the outskirts of the town, and then pass through the <strong>GateKeep</strong> to discover its streets, market, inhabitants and several of its establishments. These early encounters allow them to become familiar with their Skills and the principal mechanics of <strong>Rolemaster Unified</strong>, before the carter's disappearance gradually becomes the central concern of the adventure.</p><p>The structure of the scenario is deliberately designed to accommodate the players' growing independence. The opening scenes follow a relatively precise progression, combining the narrative with the successive stages of character creation and an introduction to <strong>Foundry VTT</strong>, <strong>MERP-ui</strong> and the rules of <strong>RMU</strong>. Once the characters have passed through the GateKeep, exploration becomes more open-ended: they may wander through the town, meet its inhabitants and choose the activities in which they wish to participate, within the locations and situations provided by this module. This freedom expands further when Toran's absence begins to cause concern. The Gamemaster then relies upon <strong>investigative milestones rather than a fixed sequence of scenes</strong>, allowing the characters to gather testimony, compare information and reconstruct events according to their own initiatives.</p><p>The final part of the adventure takes them beyond Fennas Drúnin, along the roads and through the farmland of the Angle, before eventually leading them to the hideout where Toran is being held prisoner. By this stage, the players have acquired the basic knowledge needed to examine their surroundings, interpret tracks, organise reconnaissance and prepare an intervention. They may decide to act alone, negotiate with the abductors, seek assistance from the River Guards, or adopt any other approach consistent with the circumstances. The consequences of their decisions will determine the carter's fate, that of his captors, and the information they can bring back to town.</p><p>This progression allows the adventure to move naturally from closely guided character creation to a situation in which players freely choose their immediate objectives and how to achieve them. <strong>The rules are introduced as situations arise, while the initiative gradually passes into the characters' hands.</strong></p><p>The overall progression of the adventure can therefore be summarised as follows:</p><p><strong>Imagine → Create → Develop → Discover → Investigate → Track → Observe → Act → Understand</strong></p></section>"
+          },
+          "sort": 1000000,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {
+            "at-the-gates-of-fennas-drunin": {
+              "section": "A.2",
+              "language": "en"
+            }
+          },
+          "title": {
+            "show": true,
+            "level": 1
+          }
+        },
+        {
+          "_id": "3f9687ecf78552f6",
+          "name": "A.2.1 — Those Arriving in Fennas Drúnin",
+          "type": "text",
+          "text": {
+            "format": 1,
+            "content": "<section class=\"gates-chapter-a\" data-gates-secret-layout=\"0.1.8\" data-section=\"A.2.1\" lang=\"en\">\n<p>The adventure begins on the roads of the Angle, as several travellers make their way towards Fennas Drúnin. Players gradually discover their characters as they approach the town, beginning with their <strong>Race</strong>, which establishes their belonging to one of the peoples of Middle-earth and the first visible features of their appearance. Their <strong>Profession</strong> then provides insight into their abilities and training, while their <strong>Culture</strong> sheds light upon their origins, traditions and understanding of the world. During the final miles of the journey, the characters become acquainted, exchange a little information about their backgrounds and begin to form a group whose motivations will become clearer as events unfold.</p>\n<p>As they approach the <strong>GateKeep</strong>, initial character creation is completed with the assignment of Characteristics, cultural and professional choices, Predispositions, Combat Training and, where applicable, the selection of Spell Lists. Once this stage has been completed and approved, each character receives the <strong>10,000 Experience Points</strong> required for their first development and advances to <strong>level 1</strong>. The Development Point Reserve provides a degree of flexibility in the allocation of Skills, allowing players to refine certain choices as they encounter their first situations in play.</p>\n<p>Arriving before the town gates also provides an opportunity to introduce the first Skill rolls, particularly <strong>Region Lore</strong>, through observations of the fortifications and the identification of the River Guards. Conversations with the guards illustrate an equally important principle: ordinary actions do not systematically require a roll. Conversations and straightforward requests for information proceed naturally unless a particular difficulty justifies a Manoeuvre. When the characters finally pass through the GateKeep, they possess their initial abilities and are ready to take a more active role in shaping the adventure.</p>\n</section>"
+          },
+          "sort": 1100000,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {
+            "at-the-gates-of-fennas-drunin": {
+              "section": "A.2.1",
+              "language": "en"
+            }
+          },
+          "title": {
+            "show": true,
+            "level": 2
+          }
+        },
+        {
+          "_id": "53f9ab04f832b621",
+          "name": "A.2.2 — The Market",
+          "type": "text",
+          "text": {
+            "format": 1,
+            "content": "<section class=\"gates-chapter-a\" data-gates-secret-layout=\"0.1.8\" data-section=\"A.2.2\" lang=\"en\"><p>The <strong>Market of Fennas Drúnin</strong> is the first genuinely open environment in the adventure. The characters may complete their equipment, examine merchandise, meet the inhabitants or linger among the many activities taking place around the square. A stubborn mule, a damaged wheel, negotiations between merchants or the arrival of goods from distant lands offer opportunities to become involved, without requiring the players to follow any particular sequence of events.</p><p>Skill development will now begin with the intentions expressed by the players: <strong>Intention → Skill Category → Skill → Roll, if necessary</strong>. Depending upon the circumstances, they may therefore use Perception, Social Awareness, Trading, Animal Handling, Tracking, or various Lore and Crafting Skills. The Gamemaster guides their initial decisions by helping them identify the appropriate mechanics, gradually allowing them greater independence in resolving their actions.</p><p>It is also at the Market that <strong>Edrin Vale</strong> first appears, a merchant whose attention frequently turns towards the GateKeep. He is expecting a cart that should have arrived during the morning, driven by a man named <strong>Toran</strong>. At this hour, the delay is not yet alarming and blends naturally with the ordinary concerns of a day's trading. The information can therefore be introduced discreetly among the conversations and activities of the square, before acquiring greater significance as the adventure progresses.</p></section>"
+          },
+          "sort": 1200000,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {
+            "at-the-gates-of-fennas-drunin": {
+              "section": "A.2.2",
+              "language": "en"
+            }
+          },
+          "title": {
+            "show": true,
+            "level": 2
+          }
+        },
+        {
+          "_id": "40ab360457f0a095",
+          "name": "A.2.3 — The Battle Standard Inn",
+          "type": "text",
+          "text": {
+            "format": 1,
+            "content": "<section class=\"gates-chapter-a\" data-gates-secret-layout=\"0.1.8\" data-section=\"A.2.3\" lang=\"en\">\n<p>Near the GateKeep, <strong>the Battle Standard Inn</strong> offers the characters an atmosphere markedly different from that of the Market. Off-duty River Guards, caravaners, drivers, mercenaries and regular patrons gather around its tables to eat, drink and exchange news. Players may listen to travellers, join a game, participate in a lively discussion or simply take advantage of this first stop to observe the customs of an establishment frequented by those who travel the roads of the Angle.</p>\n<p>This stage naturally develops the use of <strong>Social Skills</strong>, particularly by distinguishing Perception, which allows characters to notice observable details, from Social Awareness, which is concerned with understanding attitudes and relationships between individuals. Influence becomes relevant when a character genuinely attempts to persuade someone, alter their behaviour or obtain a concession. Conversations also allow players to discover that information gathered from inhabitants varies in reliability: some recount events they witnessed themselves, while others repeat things they have heard or express their own assumptions.</p>\n<p>Meanwhile, <strong>Toran's cart has still not arrived</strong>. Among travellers who know the driver or regularly follow his route, a few remarks begin to circulate. His delay now seems unusual, particularly to those who know he was expected in town during the morning. Concern nevertheless remains restrained: the roads present enough unexpected difficulties that nobody can yet conclude that an accident or disappearance has occurred.</p>\n</section>"
+          },
+          "sort": 1300000,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {
+            "at-the-gates-of-fennas-drunin": {
+              "section": "A.2.3",
+              "language": "en"
+            }
+          },
+          "title": {
+            "show": true,
+            "level": 2
+          }
+        },
+        {
+          "_id": "80a53a73bd1fc22b",
+          "name": "A.2.4 — The Oak Grove Inn",
+          "type": "text",
+          "text": {
+            "format": 1,
+            "content": "<section class=\"gates-chapter-a\" data-gates-secret-layout=\"0.1.8\" data-section=\"A.2.4\" lang=\"en\"><p>Situated in a residential quarter of western Fennas Drúnin, <strong>the Oak Grove Inn</strong> welcomes a wealthier and more discreet clientele than the Battle Standard Inn. Residents, visiting travellers, influential townspeople and members of the Council gather there to dine or converse in peaceful surroundings. The characters may observe relationships between guests, recognise prominent figures in the town and discover the personal connections linking several of its notables, particularly <strong>Paetric and Feagwin</strong>.</p><p>Conversations here are generally more restrained, and information often emerges through exchanges whose subtleties may be as important as the words themselves. <strong>Social Awareness</strong>, various <strong>Lore Skills</strong> and, when characters seek to influence a decision or obtain a favour, <strong>Influence</strong> are particularly well suited to this environment.</p><p>Here too, Toran's delay begins to cause concern among those familiar with the surrounding farms and the habits of local carriers. Several hours have passed since his expected departure, and nobody appears to have received any news explaining the delay. The characters may overhear these concerns without necessarily giving them their full attention.</p><p>The Market, the Battle Standard Inn and the Oak Grove Inn thus represent three complementary aspects of urban life, which the characters remain free to explore. They may visit these establishments in whatever order they choose, return to places they have already frequented or concentrate on particular encounters. Toran's delay develops alongside their activities until the information gathered makes a genuine investigation necessary.</p></section>"
+          },
+          "sort": 1400000,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {
+            "at-the-gates-of-fennas-drunin": {
+              "section": "A.2.4",
+              "language": "en"
+            }
+          },
+          "title": {
+            "show": true,
+            "level": 2
+          }
+        },
+        {
+          "_id": "b1e16f86e62592fe",
+          "name": "A.2.5 — An Unusual Delay",
+          "type": "text",
+          "text": {
+            "format": 1,
+            "content": "<section class=\"gates-chapter-a\" data-gates-secret-layout=\"0.1.8\" data-section=\"A.2.5\" lang=\"en\">\n<p>From this chapter onwards, the adventure gradually moves away from its guided introductory structure and becomes an <strong>open-ended investigation</strong>, in which the Gamemaster relies upon a few essential milestones rather than an imposed sequence of scenes. Players choose whom they wish to question, compare witness accounts and determine which approaches are most likely to provide further information.</p>\n<p>The first challenge is to establish that <strong>Toran's delay can no longer be explained as an ordinary inconvenience</strong>. The characters may find <strong>Edrin Vale</strong>, obtain descriptions of the carter, his horse <strong>Brunet</strong> and the expected cargo, then reconstruct the route he was supposed to follow from <strong>Brévan Farm</strong>. Information gathered from the River Guards and travellers who arrived along the same road subsequently allows them to identify the last witnesses and progressively narrow down the stretch of road where his trail disappears.</p>\n<p>This investigation may follow several different paths, without requiring any particular order. Characters originating from Fennas Drúnin or the surrounding countryside may draw upon their knowledge of the families, farms and roads of the Angle. Some information will naturally be familiar to them, while other matters may justify the use of <strong>Region Lore</strong>, with appropriate advantages reflecting their personal experience.</p>\n<p>The witness accounts eventually reveal the limitations of an investigation conducted entirely within the town. The characters then realise that they must examine Toran's route themselves, searching for tracks and physical clues that conversations alone cannot provide. Their departure from Fennas Drúnin marks the transition from gathering information among its inhabitants to conducting a direct investigation in the countryside.</p>\n</section>"
+          },
+          "sort": 1500000,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {
+            "at-the-gates-of-fennas-drunin": {
+              "section": "A.2.5",
+              "language": "en"
+            }
+          },
+          "title": {
+            "show": true,
+            "level": 2
+          }
+        },
+        {
+          "_id": "e4361b12f83b353f",
+          "name": "A.2.6 — Following Toran's Trail to the Hideout",
+          "type": "text",
+          "text": {
+            "format": 1,
+            "content": "<section class=\"gates-chapter-a\" data-gates-secret-layout=\"0.1.8\" data-section=\"A.2.6\" lang=\"en\">\n<p>The investigation continues along the agricultural tracks of the Angle, from the old embankment and the lands of the Haldens towards an abandoned farm track. The characters search for evidence of Toran's passage, examine the marks left in softer ground and eventually discover where his cart departed from the road. They may find the vehicle concealed some distance from the track and establish that its cargo has been searched, several crates bearing signs of a search clearly undertaken with a particular purpose.</p>\n<p>Examining the area allows them to follow the trail of <strong>Brunet</strong> and the abductors to an <strong>isolated hideout</strong>, where Toran is being held prisoner. There, the characters discover three men, <strong>Galdren, Harek and Varn</strong>, whose names they may eventually learn by watching them or listening to their conversations. Careful reconnaissance also allows them to locate the carter, observe his captors' habits and understand that the men have recovered the object they sought among the cargo, although they do not entirely agree upon what should be done with their prisoner.</p>\n<p>How this final intervention unfolds is largely in the players' hands. They may observe the hideout from a distance, prepare a diversion, attempt to free Toran discreetly, negotiate with his captors, seek assistance from the <strong>River Guards</strong>, or engage in combat directly. If fighting occurs, the positions and advantages of each participant will depend upon decisions made during reconnaissance: the characters may prepare their own ambush, approach without any particular advantage or fall into Galdren's trap if they were detected while approaching.</p>\n<p>Should a confrontation occur, it provides an opportunity to introduce the principal combat mechanics of <strong>RMU</strong>, particularly Surprise, initiative, movement, cover, defence, attacks, critical hits and Morale. It also allows players to discover the importance of retreating or opening negotiations at the right moment. Seeking assistance from the authorities remains a legitimate option and may introduce <strong>Sergeant Calwen Rusk</strong>, secretly connected to Amrill's network, whose decisions may discreetly influence subsequent events. Whatever the circumstances, <strong>freeing Toran remains the priority</strong>, and capturing every one of his abductors is not a necessary condition for successfully completing the adventure.</p>\n</section>"
+          },
+          "sort": 1600000,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {
+            "at-the-gates-of-fennas-drunin": {
+              "section": "A.2.6",
+              "language": "en"
+            }
+          },
+          "title": {
+            "show": true,
+            "level": 2
+          }
+        },
+        {
+          "_id": "6b21bb6d43fcc938",
+          "name": "A.2.7 — The Resolution",
+          "type": "text",
+          "text": {
+            "format": 1,
+            "content": "<section class=\"gates-chapter-a\" data-gates-secret-layout=\"0.1.8\" data-section=\"A.2.7\" lang=\"en\">\n<p>The resolution depends upon the decisions made by the characters and the consequences of their intervention at the hideout. <strong>Toran may be freed through negotiation, a discreet rescue operation or armed confrontation</strong>, while Galdren, Harek and Varn may be captured, wounded, killed or forced to flee. Their two companions, <strong>Keldan and Branoc</strong>, may also have become involved if their movements brought them back into the area. Any intervention by the River Guards, Calwen Rusk's decisions and the fate of the package hidden among the cargo will all help determine the circumstances of the characters' return.</p>\n<p><strong>Rescuing the carter remains the principal measure of the characters' success.</strong> If they bring him back to Fennas Drúnin alive, they will have accomplished the essential part of their mission, even if some abductors escape or the object they sought remains missing. Arrests, information obtained and recovery of the package constitute additional achievements that may have consequences for the main campaign.</p>\n<p>If the package has been recovered, its contents provide the first physical evidence of clandestine activities extending far beyond the abduction itself. The characters discover two sachets of narcotics and a supply manifest listing tools, oil, ropes and provisions for <strong>twenty men over ten days</strong>, together with a nocturnal delivery to a mysterious location designated <strong>\"Point B — North Bank\"</strong>. This information suggests the existence of an organised group or an isolated worksite without revealing the true identity of those behind it. If the object has escaped them, clues discovered in the cart and Toran's testimony may nevertheless allow them to understand that his captors were searching for particular merchandise concealed among ordinary supplies.</p>\n<p>The return to Fennas Drúnin finally brings the characters back to <strong>Edrin Vale</strong>, who is reunited with the carter whose delivery he had been expecting. Any prisoners may be handed over to the authorities, while the players decide which discoveries they wish to report and what further action they intend to take. If Rusk was involved, his behaviour and any suspicions he may have aroused will retain their significance. The adventure may then conclude with the award of Experience Points or the completion of a narrative milestone, depending upon the method of advancement chosen for the campaign.</p>\n</section>"
+          },
+          "sort": 1700000,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {
+            "at-the-gates-of-fennas-drunin": {
+              "section": "A.2.7",
+              "language": "en"
+            }
+          },
+          "title": {
+            "show": true,
+            "level": 2
+          }
+        },
+        {
+          "_id": "24478b97adb830d8",
+          "name": "A.2.8 — Conclusion and Transition to the Campaign",
+          "type": "text",
+          "text": {
+            "format": 1,
+            "content": "<section class=\"gates-chapter-a\" data-gates-secret-layout=\"0.1.8\" data-section=\"A.2.8\" lang=\"en\">\n<p><em>At the Gates of Fennas Drúnin</em> reaches its conclusion with Toran's return and the decisions made by the characters to secure his release. Resorting to weapons remains optional, and success in this first adventure rests primarily upon their ability to investigate, interpret the information they gather and exercise sound judgement when confronted with danger.</p>\n<p>If the group continues into <em>The Fate of Fennas Drúnin</em>, several unanswered questions may naturally become part of the developing campaign: the identity of those who organised the interception, the origin of the package, the intended destination of the supplies listed on the manifest, and the reasons why certain representatives of authority may have appeared unusually accommodating towards the abductors. These elements provide the first indications of a wider intrigue, whose true ramifications will gradually emerge throughout the campaign.</p>\n<p><strong>The characters will thus have completed a self-contained adventure while uncovering the first traces of events whose true significance still lies beyond their understanding.</strong></p>\n</section>"
+          },
+          "sort": 1800000,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {
+            "at-the-gates-of-fennas-drunin": {
+              "section": "A.2.8",
+              "language": "en"
+            }
+          },
+          "title": {
+            "show": true,
+            "level": 2
+          }
+        }
+      ],
+      "folder": "eRcZSp0UF42YAsqE"
+    },
+    {
+      "_id": "4f7ad8b686089392",
+      "name": "3 — Distribution and Architecture",
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "at-the-gates-of-fennas-drunin": {
+          "chapter": "A",
+          "locale": "en",
+          "source": "user-word-2026-11-22",
+          "managed": true,
+          "section": "A.3"
+        }
+      },
+      "sort": 300000,
+      "pages": [
+        {
+          "_id": "962bbaf6af6ceb61",
+          "name": "A.3 — Distribution and Architecture",
+          "type": "text",
+          "text": {
+            "format": 1,
+            "content": "<section class=\"gates-chapter-a\" data-gates-secret-layout=\"0.1.8\" data-section=\"A.3\" lang=\"en\">\n<p><em>At the Gates of Fennas Drúnin</em> is a free, unofficial, non-commercial fan-made module developed for <strong>MERP-ui</strong> and intended for use with the <strong>Rolemaster Unified</strong> rules. It is an independent creation produced with respect for the rights associated with the pre-existing works, fictional universes, game systems and other materials upon which its adaptation of Middle-earth is based.</p>\n<p><strong>© 2026 Jean-Brice GAYET. All rights reserved in respect of the module's original creations protected by copyright</strong>, subject to the rights held by the owners of pre-existing works and materials.</p>\n<p>Downloading the module grants permission to install and use it for <strong>private, non-commercial gaming sessions</strong>, on a personal, royalty-free, non-exclusive and non-transferable basis. Copies strictly necessary for this purpose are permitted. This authorisation allows Gamemasters and their players to enjoy the adventure freely, without granting any right to redistribute its contents, modify them for public distribution or exploit them commercially.</p>\n<p><strong>Any direct or indirect commercial exploitation of all or any part of the module is prohibited without the author's prior written permission.</strong> This prohibition includes its sale or resale in digital or printed form, its provision in exchange for payment, a subscription or any other financial benefit, and its inclusion in a compilation, bundle, commercial service or reward reserved for supporters of a crowdfunding campaign. It also extends to any printing or distribution for remuneration, as well as the republication, repackaging or distribution of the module under another name, including after modification of its contents.</p>\n<p><strong>Sharing the official link through which the module can be downloaded free of charge is freely permitted and encouraged.</strong> However, uploading copies, redistributing its files or making them available through other platforms, even without charge, requires the author's prior written consent. This provision is intended to preserve the module's integrity, ensure proper identification of its origin and maintain consistency across future updates.</p>\n<p>The free availability of <em>At the Gates of Fennas Drúnin</em> constitutes <strong>neither a transfer of rights, nor a waiver of copyright, nor permission for subsequent commercial exploitation or redistribution</strong>. Subject to exceptions provided by applicable law and the rights of third parties, any unauthorised reproduction, adaptation, translation, transformation or distribution of protected material may constitute copyright infringement, particularly under Articles <strong>L122-4, L335-2 and L335-3 of the French Intellectual Property Code (</strong><em><strong>Code de la propriété intellectuelle</strong></em><strong>)</strong>.</p>\n<p>Finally, <em>At the Gates of Fennas Drúnin</em> is an independent production that <strong>is neither approved, sponsored nor published by the holders of the rights relating to Middle-earth, MERP or Rolemaster</strong>. All pre-existing names, trademarks, characters, fictional universes, rules and other materials remain subject to the rights of their respective owners. Their inclusion in this module must not be interpreted as a claim of ownership or as implying any official affiliation.</p>\n</section>"
+          },
+          "sort": 1900000,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {
+            "at-the-gates-of-fennas-drunin": {
+              "section": "A.3",
+              "language": "en"
+            }
+          },
+          "title": {
+            "show": true,
+            "level": 1
+          }
+        }
+      ],
+      "folder": "eRcZSp0UF42YAsqE"
+    },
+    {
+      "_id": "d368fe223f621153",
+      "name": "1 — Introduction and Presentation of the Module",
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "at-the-gates-of-fennas-drunin": {
+          "chapter": "A",
+          "locale": "en",
+          "source": "user-word-2026-11-22",
+          "managed": true,
+          "section": "A.1"
+        }
+      },
+      "sort": 100000,
+      "pages": [
+        {
+          "_id": "bb56083c93b595e6",
+          "name": "A.1.1 — The Plot",
+          "type": "text",
+          "text": {
+            "format": 1,
+            "content": "<section class=\"gates-chapter-a\" data-gates-secret-layout=\"0.1.8\" data-section=\"A.1.1\" lang=\"en\">\n<p><em>At the Gates of Fennas Drúnin</em> brings the characters to <strong>Fennas Drúnin</strong>, a small town in the Angle, situated at the confluence of the Mitheithel and Bruinen rivers. The adventure accompanies their first steps along the region's roads, during which character creation is gradually completed, before introducing them to the town, its market, its inhabitants and several of its establishments. These early encounters offer opportunities to use their Skills in a variety of situations, establish relationships and become familiar with a setting that will play an important role in their future adventures.</p>\n<p>As this first day unfolds, an apparently insignificant matter begins to attract their attention: <strong>Edrin Vale is expecting a cart that should have arrived during the morning</strong>. Its driver, <strong>Toran</strong>, was due to leave <strong>Brévan Farm</strong>, owned by <strong>Brennar Brévan</strong>, at around six o'clock, carrying a shipment intended for Edrin consisting of wool, hides, provisions, tools and various supplies. A delay would hardly be unusual on the roads of the Angle, but the hours pass without Toran appearing or sending word. Edrin begins making enquiries himself, while the River Guards start questioning travellers entering the town.</p>\n<p>The accounts gathered gradually reveal that this absence is more than an ordinary delay. Toran was indeed seen on the road during the morning, first by <strong>Elda Renn</strong> and later, at around eight o'clock, by <strong>Madel</strong>, but he never reached the area around Halden Farm. <strong>Orren and his companions</strong>, who crossed Bréda Bridge later that morning, encountered neither the carter nor his vehicle. By comparing these accounts, the characters can reconstruct part of his journey and identify the stretch of road where his trail appears to disappear. Their investigation then leads them beyond Fennas Drúnin, through the farmland and tracks connecting the surrounding farms.</p>\n<p>Once there, witness accounts gradually give way to physical evidence. Wheel tracks leave the road, several sets of footprints appear in the softer ground, and the vegetation bears signs of having been forcibly disturbed. The characters may discover the cart concealed away from the road, establish that its cargo has been searched, and find that one of the crates has been forced open. Examining the scene and piecing together these clues allows them to understand that Toran was compelled to leave the road, that his merchandise was subjected to a deliberate search, and that several men took him to a <strong>small, isolated hideout</strong> concealed somewhere nearby.</p>\n<p>The truth, known only to the Gamemaster at this stage, is that <strong>Toran and Edrin are entirely innocent</strong>. Unbeknownst to the carter, a small package wrapped in oilcloth was hidden beneath the false bottom of one of the crates transported from Brévan Farm. This object belongs to the clandestine network operated by <strong>Amrill</strong>, also known as <strong>Uzathor</strong>, Angmar's principal agent in the region. To circulate messages, drugs and supplies without directly exposing his own men, Amrill regularly uses ordinary commercial shipments and carriers who know nothing of the true nature of certain objects secretly placed among their goods. This method allows the network to exploit the established trade routes between the farms and markets of the Angle while minimising the risk of attracting the authorities' attention.</p>\n<p>On this occasion, the discreet recovery of the package has failed. Three members of an outlying cell of the network, <strong>Galdren, Harek and Varn</strong>, were forced to improvise by intercepting Toran on the road. They searched his cargo, recovered the object they were seeking, and then took the carter prisoner when it became clear that he had witnessed too much to be simply left behind. They had not originally intended to kill him: the violent disappearance of a man known throughout the surrounding area would be precisely the sort of incident likely to provoke the investigations and questions their employers normally strive to avoid. They therefore keep him prisoner at the hideout while waiting for an opportunity to leave the area without drawing further attention.</p>\n<p>By following the abductors' tracks, the characters eventually discover this hideout and may prepare their intervention according to the information they have gathered. They can observe the surroundings, study the movements of the three men, locate Toran and examine the different approaches before deciding how to proceed. The ensuing confrontation depends entirely upon their choices: they may attempt a direct assault, prepare an ambush, open negotiations, try to free the prisoner discreetly, or return to Fennas Drúnin to request assistance from the <strong>River Guards</strong>. Each approach offers different possibilities, whose consequences will depend upon the players' initiatives and the occupants' reactions.</p>\n<p>Seeking help from the authorities may, moreover, introduce the first indication that something is amiss. <strong>Sergeant Calwen Rusk</strong>, responsible for organising reinforcements, secretly maintains connections with Amrill's network. Under the guise of caution and concern for the prisoner's safety, he may attempt to facilitate the abductors' escape, delay their arrest, or make certain compromising clues disappear. His intervention nevertheless remains that of an experienced officer whose decisions may appear perfectly reasonable to both the characters and the loyal guards accompanying him. The players may notice inconsistencies in his behaviour without yet possessing the information needed to understand his true motives.</p>\n<p>If the package falls into their hands and they take the time to examine it, the characters discover <strong>two small sachets of narcotics</strong>, accompanied by a peculiar supply manifest. It lists shovels, picks, nails, ropes, oil and provisions sufficient for <strong>twenty men over ten days</strong>, together with a nocturnal delivery to a mysterious location designated <strong>\"Point B — North Bank\"</strong>. No names identify the intended recipients: the document mentions neither Amrill, nor Angmar, nor <strong>Minas Brethil</strong>. It nevertheless indicates that an organisation with considerable resources is secretly supplying a substantial group of men or an isolated worksite somewhere in the region. If the characters fail to recover the package, the crate's false bottom, Toran's testimony and the evidence left by the search may still reveal that the abductors were looking for a particular object and that ordinary commercial shipments are probably being used to conceal clandestine transports.</p>\n<p>By the end of this first adventure, <strong>rescuing Toran remains the essential objective</strong>, while most other consequences depend upon the decisions made by the players. The abductors may have been killed, captured or forced to flee; the package may have been recovered, carried away or discreetly concealed; some characters may harbour suspicions about Rusk, while others will have noticed nothing unusual. These differences must be preserved, for they will determine what information the characters possess when they continue their adventures in <em>The Fate of Fennas Drúnin</em>.</p>\n<p>The adventure is therefore not intended to reveal the main campaign's plot prematurely. The conclusions available to the characters must correspond to the clues they have actually discovered. They may establish with reasonable certainty that <strong>Toran was the victim of a carefully organised interception rather than an attack by ordinary bandits</strong>, and that his cargo contained something the abductors were particularly determined to recover. Discovering the false bottom or the package may reveal that legitimate commercial shipments are being used to transport certain goods clandestinely. Finally, examining the supply manifest will provide an even more troubling piece of information: <strong>someone in the vicinity of Fennas Drúnin is organising supplies for a group or undertaking on a scale far beyond the activities of a handful of smugglers</strong>.</p>\n<p>Thus, what began with an almost casual remark from Edrin — <em>\"I'm expecting a cart. It should have been here this morning.\"</em> — becomes <strong>the first visible crack in Amrill's network</strong>, and the characters' first encounter with a clandestine war about which they still know almost nothing.</p>\n</section>"
+          },
+          "sort": 200000,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {
+            "at-the-gates-of-fennas-drunin": {
+              "section": "A.1.1",
+              "language": "en"
+            }
+          },
+          "title": {
+            "show": true,
+            "level": 2
+          }
+        },
+        {
+          "_id": "a50b08b7f700f0b7",
+          "name": "A.1.2 — A Standalone Module",
+          "type": "text",
+          "text": {
+            "format": 1,
+            "content": "<section class=\"gates-chapter-a\" data-gates-secret-layout=\"0.1.8\" data-section=\"A.1.2\" lang=\"en\">\n<p><em>At the Gates of Fennas Drúnin</em> is an introductory module separate from the campaign <em>The Fate of Fennas Drúnin</em>. It includes the locations, characters and resources required to run the adventure, without requiring the import of compendiums from <strong>MERP-ui</strong> or <strong>RMU Core</strong> to prepare its content. This arrangement provides the Gamemaster with a ready-to-use environment devoted to the gradual discovery of the system and the unfolding of this first story.</p>\n<p>The author's intention is to encourage players to portray believable characters living in <strong>Eriador during the middle of the Third Age</strong>, at a time when the shadow of the <strong>Witch-king of Angmar</strong> once again hangs over the kingdoms of the North. The adventure is firmly rooted in the historical and geographical setting of Middle-earth, with particular attention given to everyday life, relationships between its inhabitants, and the realities of a region exposed to threats whose true nature remains largely unknown. The campaign <em>The Fate of Fennas Drúnin</em> (<em>TFoFD</em>) explores this setting in considerably greater depth, offering a detailed account of the town, its inhabitants, the conflicts affecting the Angle, and the dangers gathering throughout the region. Reading the campaign will naturally enrich the Gamemaster's understanding of the setting, but it is not necessary to run this introductory adventure.</p>\n<p>The module architecture is based upon a deliberate distinction between the rules system, its adaptation to Middle-earth, and the adventures that make use of this setting:</p>\n<p><strong>RMU Core and RMU Spell Law</strong> are required to play and provide the rules and mechanics of <strong>Rolemaster Unified</strong>.</p>\n<p><strong>MERP-ui</strong> adapts Middle-earth to RMU through its interface and dedicated content. This general-purpose module contains no adventure.</p>\n<p><strong>At the Gates of Fennas Drúnin</strong> contains the characters, locations and resources specific to this adventure, together with the material needed to introduce the system progressively.</p>\n<p><strong>The Fate of Fennas Drúnin</strong> (<em>TFoFD</em>) is the complete campaign, including a far more detailed description of Fennas Drúnin, its inhabitants and the surrounding region.</p>\n<p><em>At the Gates of Fennas Drúnin</em> therefore uses the <strong>MERP-ui</strong> interface and shares the geographical and historical setting of <em>TFoFD</em>, while remaining playable without installing the main campaign. This separation allows MERP-ui to remain a general-purpose Middle-earth adaptation suitable for other adventures, while each scenario retains its own locations, characters and resources. The modules can consequently evolve independently, allowing Gamemasters to select the content they wish to use without unnecessarily burdening their gaming environment.</p>\n</section>"
+          },
+          "sort": 300000,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {
+            "at-the-gates-of-fennas-drunin": {
+              "section": "A.1.2",
+              "language": "en"
+            }
+          },
+          "title": {
+            "show": true,
+            "level": 2
+          }
+        },
+        {
+          "_id": "6823195ec884f605",
+          "name": "A.1.3 — Learning Through Play",
+          "type": "text",
+          "text": {
+            "format": 1,
+            "content": "<section class=\"gates-chapter-a\" data-gates-secret-layout=\"0.1.8\" data-section=\"A.1.3\" lang=\"en\"><p>Character creation is one of the great strengths of <strong>Rolemaster</strong>. Beyond Race and Profession, each character is shaped by their origins, Culture, Characteristics, training, natural abilities and the choices made throughout their development. This variety allows players to bring to life individuals with markedly different backgrounds and skills, although the wealth of possibilities may initially seem daunting to those encountering the system for the first time.</p><p><em>At the Gates of Fennas Drúnin</em> therefore integrates character creation into the adventure itself, rather than devoting an entire preliminary session to a process separate from play. <strong>Each stage of character creation emerges from a narrative scene, introduces a new aspect of the character and prepares the way for its first practical application.</strong> Players gradually discover the possibilities offered by MERP-ui while establishing the origins, experiences and abilities of the characters they will portray.</p><p>The characters take shape during their journey towards <strong>Fennas Drúnin</strong> and through their first encounters within the town. Once their initial creation is complete, they advance to <strong>level 1</strong> and begin using their Skills in practical situations: conversations with inhabitants, observation of their surroundings, minor challenges of everyday life and their first investigations. These scenes allow players to become familiar with Skill rolls and the fundamental mechanics of RMU before the adventure exposes them to more serious dangers.</p><section class=\"secret\" id=\"secret-6ZW17FKMUiROw8Ei\"><h3 class=\"gates-gm-heading\"><strong>Gamemaster's Guidance — Discovering RMU Alongside Your Players</strong></h3><p>This adventure has also been designed for a Gamemaster who is discovering <strong>Rolemaster Unified</strong>. An exhaustive knowledge of the rules is not required before beginning: the principal mechanics are introduced progressively as the characters encounter situations that call for their use. This approach allows the system to be explored in a practical context, connecting each new rule to the actions undertaken by the players and their consequences within the story.</p><p><strong>Combat</strong>, however, deserves particular preparation. Running combat in <strong>Foundry VTT</strong> involves several mechanics and controls that may take some time to become familiar with. It is therefore strongly recommended that the Gamemaster consult a few tutorials covering RMU in Foundry beforehand, to become acquainted with the structure of a combat round, the resolution of attacks and the interface's principal functions. This preparation will make the first encounters considerably easier to manage and allow more attention to be devoted to the players' decisions.</p></section><p>Throughout the adventure, the <strong>“Gamemaster's Guidance”</strong> sections accompany important stages of play. They explain the actions players need to perform within <strong>MERP-ui</strong>, indicate where to find the necessary elements in <strong>Foundry VTT</strong>, and introduce the <strong>RMU</strong> rules relevant to each situation. They also help distinguish between explanations essential to the current scene and those that may be addressed later, once the characters have gained more experience.</p><p>The aim is to reveal the depth of Rolemaster progressively, giving players time to understand their options and become familiar with the decisions available to their characters. <strong>Introduce each rule when it becomes necessary, and allow players to discover how it works through their own actions.</strong> Learning will thus accompany the natural progression of the adventure without unnecessarily interrupting the narrative.</p></section>"
+          },
+          "sort": 400000,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {
+            "at-the-gates-of-fennas-drunin": {
+              "section": "A.1.3",
+              "language": "en"
+            }
+          },
+          "title": {
+            "show": true,
+            "level": 2
+          }
+        },
+        {
+          "_id": "a1d0201a2602f78e",
+          "name": "A.1.4 — From Character Creation to the First Combat Encounter",
+          "type": "text",
+          "text": {
+            "format": 1,
+            "content": "<section class=\"gates-chapter-a\" data-gates-secret-layout=\"0.1.8\" data-section=\"A.1.4\" lang=\"en\"><p>The adventure follows the progression of players discovering <strong>Rolemaster Unified</strong>, guiding them from the first stages of character creation to their possible first combat encounter. The opening scenes allow them to choose their <strong>Race, Culture and Profession</strong>, generate and assign their <strong>Characteristics</strong>, and then determine the elements associated with their training, natural abilities and <strong>Combat Training</strong>. If the Gamemaster permits spellcasting professions, players may also select their initial spell lists. This decision deserves particular consideration: by the middle of the Third Age, magic has become rare, and its use may have consequences extending far beyond the immediate effects of a spell.</p><p>Once this initial creation process has been completed and approved, the Gamemaster awards each character the <strong>10,000 Experience Points</strong> required for their first development. The characters then advance to <strong>level 1</strong>, allocate their Development Points and begin acquiring the Skills that will allow them to interact with the world around them.</p><p>Learning to use these Skills forms the second stage of the adventure. Rather than asking players to examine every Skill listed on their character sheets immediately, the scenario encourages them to approach the system through <strong>Skill Categories</strong>, following a simple sequence: <strong>“What do I want to do? Which Category does this action belong to? Which Skill should I use?”</strong> This method encourages players to express their intentions within the fiction before identifying the mechanics needed to resolve them. The first situations encountered upon entering <strong>Fennas Drúnin</strong> provide opportunities to practise this approach without significant consequences, before a local matter leads them to make more independent use of their social, observational and investigative Skills. As witness accounts accumulate and clues become increasingly important, these exercises develop naturally into the opening stages of a genuine investigation.</p><p>The adventure may eventually lead the characters into their <strong>first armed confrontation</strong>, designed to introduce the principal combat mechanics of RMU progressively: initiative, movement, stride, positioning, managing distances, attacks, defence, wounds and critical hits. This encounter should remain appropriate to the group's capabilities, both in the number of opponents and in the circumstances under which the confrontation takes place. The characters also have several ways to avoid fighting altogether, through reconnaissance, negotiation, a discreet intervention or assistance from the River Guards. Their first experience of combat may therefore be an actual battle or the discovery that a dangerous situation can be resolved without resorting to weapons.</p><section class=\"secret gates-gm-secret\" id=\"secret-om8qaQRk8JAMhciB\"><h3 class=\"gates-gm-heading\"><strong>Gamemaster's Guidance — Who Creates the Characters?</strong></h3><p>Before beginning the adventure, make sure that every player has an <strong>Actor</strong> representing their character in <strong>Foundry VTT</strong>, with the necessary permissions to open and edit their character sheet. There are two ways to organise this stage, depending upon how you prefer to prepare your sessions and how much independence you wish to give your players.</p><p><strong>The Gamemaster creates the Actors.</strong> You can create an Actor for each character yourself, then assign ownership to the appropriate player. That player can subsequently open their character sheet and complete the various creation stages provided by MERP-ui as normal. This method is particularly suitable if you prefer to have all the characters present in the World before the session begins.</p><p><strong>The players create their own Actors.</strong> This second method is particularly well suited to the spirit of the adventure, as it allows players to discover how Foundry VTT works from the outset and participate in the entire character creation process. To enable this, open <strong>User Permission Configuration</strong> and activate the <strong>Create Actors</strong> permission for the role assigned to your players. Each player will then be able to create their own Actor directly within the World before continuing character creation through the adventure's opening scenes.</p><figure class=\"gates-figure\"><img alt=\"Foundry VTT interface\" src=\"modules/at-the-gates-of-fennas-drunin/assets/images/chapter-a-1.jpg\"/></figure><p>This permission applies to every user assigned the selected role. If you wish to allow Actor creation only during this initial stage, you can disable the permission once the characters have been completed, without removing the players' ownership of their individual character sheets.</p><p><strong>Whichever method you choose, make sure every player can open and edit their own character sheet before proceeding.</strong> The following stages depend upon this capability, as players will be required to make several choices themselves through the MERP-ui interface.</p></section><p></p><section class=\"secret gates-gm-secret\" id=\"secret-YvCbKdzOe7CY7K9C\"><h3 class=\"gates-gm-heading\"><strong>Gamemaster's Guidance — World Settings Applied by the Adventure</strong></h3><p>When the World loads, <strong>At the Gates of Fennas Drúnin</strong> automatically applies the settings established for the adventure. The environment is configured for <strong>MERP-RMU in the Third Age</strong>, with <strong>magical consequence automation enabled</strong>, <strong>Medium Shadow Activity</strong>, the <strong>Middle Third Age (+0)</strong> period and the <strong>Frontier / Urban</strong> region. The <strong>Development Point (DP) Reserve</strong> is also set to <strong>25</strong>, in accordance with the choices made for this introductory adventure.</p><figure class=\"gates-figure\"><img alt=\"Foundry VTT interface\" src=\"modules/at-the-gates-of-fennas-drunin/assets/images/chapter-a-2.jpg\"/></figure><p>These settings are handled directly by the module and require no manual preparation before the first session. They establish a consistent framework for all characters and allow the particular features of adapting Middle-earth to RMU to be introduced progressively, especially those concerning magic and the influence of the Shadow.</p><p>The operation of the DP Reserve, together with the reasons for selecting this value, will be explained in greater detail when the characters advance to <strong>level 1</strong>. The Gamemaster can then introduce its use in the context of Skill development, at the moment when players actually need it.</p></section></section>"
+          },
+          "sort": 500000,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {
+            "at-the-gates-of-fennas-drunin": {
+              "section": "A.1.4",
+              "language": "en"
+            }
+          },
+          "title": {
+            "show": true,
+            "level": 2
+          }
+        },
+        {
+          "_id": "b3563c542915ae66",
+          "name": "A.1.5 — Fennas Drúnin as the First Setting for Adventure",
+          "type": "text",
+          "text": {
+            "format": 1,
+            "content": "<section class=\"gates-chapter-a\" data-gates-secret-layout=\"0.1.8\" data-section=\"A.1.5\" lang=\"en\">\n<p><strong>Fennas Drúnin</strong> provides a particularly suitable setting for an introductory adventure, while drawing upon the rich world developed by <strong>Phillip Gladney</strong> in <em>The Fate of Fennas Drúnin</em>. Situated at the confluence of the Mitheithel and Bruinen rivers, in the heart of the Angle, the town is a natural meeting place where travellers, merchants and inhabitants of widely differing backgrounds may encounter one another. Its location also allows the adventure to move easily from the bustle of its streets and market to the surrounding farms, and then onwards to the paths, woods and wilder lands stretching beyond the cultivated fields. This variety offers the characters their first glimpse of the different environments they may explore during their adventures.</p>\n<p>The characters may come from Fennas Drúnin or the surrounding countryside, be staying there during a journey, have arrived to trade or seek employment, or simply have crossed paths shortly before the adventure begins. This freedom allows players to create the characters they wish to portray, giving them varied origins, aspirations and personal histories without having to invent an artificial explanation for their presence in the same group. <strong>The adventure will gradually give them reasons to become acquainted, travel together and combine their efforts</strong>, until a shared investigation leads them beyond the town walls.</p>\n</section>"
+          },
+          "sort": 600000,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {
+            "at-the-gates-of-fennas-drunin": {
+              "section": "A.1.5",
+              "language": "en"
+            }
+          },
+          "title": {
+            "show": true,
+            "level": 2
+          }
+        },
+        {
+          "_id": "84acb6c8e116958c",
+          "name": "A.1.6 — MERP, RMU and the Rules Specific to Middle-earth",
+          "type": "text",
+          "text": {
+            "format": 1,
+            "content": "<section class=\"gates-chapter-a\" data-gates-secret-layout=\"0.1.8\" data-section=\"A.1.6\" lang=\"en\">\n<p>The mechanics used in this adventure are based upon <strong>Rolemaster Unified</strong>, whose rules have been adapted to Tolkien's world through <strong>MERP-ui</strong>. These adaptations preserve the richness and precision of the system while respecting the historical, cultural and supernatural characteristics of Middle-earth. A detailed presentation of these rules is available in the <strong>MERP-RMU</strong> folder of the <strong>MERP-ui</strong> module, which the Gamemaster may consult throughout the adventure.</p>\n<p>This documentation covers the peoples and Cultures of Middle-earth, their associated Professions, and the particular aspects of character creation. It also devotes considerable attention to magic, whose nature, practice and consequences differ significantly from those found in a traditional fantasy setting. The Gamemaster will find rules covering the three Realms of magic — <strong>Essence, Mentalism and Channeling</strong> — the discreet use of supernatural powers, and the risk of attracting the attention of the Shadow. The mechanics associated with the <strong>Morgoth Element</strong>, <strong>Corruption</strong> and <strong>Sorcery</strong> are also explained, together with the conditions governing the availability and learning of <strong>Spell Lists</strong>, which play an essential role in adapting Rolemaster to Middle-earth.</p>\n<section class=\"secret gates-gm-secret\" id=\"secret-rBfdT6NdGrTxmRls\"><h3 class=\"gates-gm-heading\"><strong>Gamemaster's Guidance — What Should You Read Before Beginning?</strong></h3>\n<p>To prepare for this first adventure, begin by consulting the general introduction to <strong>MERP-RMU</strong>, followed by the rules directly relevant to the characters your players wish to portray. This will provide an understanding of the adaptation's principal features without requiring you to study the entire documentation immediately.</p>\n<p>If none of the characters practises magic, the detailed rules concerning the Shadow, Corruption and Sorcery may be explored later. However, if a player chooses a spellcasting Profession, take the time to familiarise yourself with the rules governing their <strong>Realm of magic</strong>, together with the possible consequences of using supernatural powers. These mechanics are integral to the atmosphere of Middle-earth and should be understood before the character begins casting spells.</p>\n<p>As with the other aspects of <strong>Rolemaster Unified</strong>, favour a gradual introduction to the rules, exploring those that are relevant to the players' choices and the situations they encounter. <strong>The essential thing is to have sufficient knowledge to run the opening scenes confidently; the remaining mechanics can be introduced naturally as the adventure unfolds.</strong></p>\n</section></section>"
+          },
+          "sort": 700000,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {
+            "at-the-gates-of-fennas-drunin": {
+              "section": "A.1.6",
+              "language": "en"
+            }
+          },
+          "title": {
+            "show": true,
+            "level": 2
+          }
+        },
+        {
+          "_id": "7a8f52caa61f3799",
+          "name": "A.1.7 — A Prelude to the Campaign",
+          "type": "text",
+          "text": {
+            "format": 1,
+            "content": "<section class=\"gates-chapter-a\" data-gates-secret-layout=\"0.1.8\" data-section=\"A.1.7\" lang=\"en\">\n<p>By the end of this adventure, a beginning player should have acquired the knowledge needed to create a character in <strong>MERP-ui</strong>, understand its principal elements and begin using the rules of <strong>Rolemaster Unified</strong> with a degree of independence. They should be able to distinguish between <strong>Race, Culture and Profession</strong>, understand the general purpose of <strong>Characteristics</strong>, recognise the different stages of development at <strong>level 1</strong>, and become familiar with the main <strong>Skill Categories</strong>. They will also have learned how to select an appropriate Skill for an action they wish to undertake, make a roll and interpret its consequences, whether during a social interaction, an observation or an investigation.</p>\n<p>The successive scenes will also have introduced movement on a tactical map, the importance of positioning and distance, and the fundamental principles of combat in <strong>RMU</strong>, should events have led the group into a confrontation. Beyond the mechanics themselves, players will above all have begun to understand how their characters' intentions, the choices they make and the results of their actions combine to shape the course of an adventure.</p>\n<p>The aim of this scenario is therefore to provide players with <strong>a sufficiently solid foundation to play Rolemaster Unified and continue learning the system</strong>. Its depth and richness will reveal themselves gradually through the situations they encounter and the opportunities offered by their characters' development.</p>\n<section class=\"secret gates-gm-secret\" id=\"secret-VVRHO3SvdqsLvLsL\"><h3 class=\"gates-gm-heading\"><strong>Gamemaster's Guidance — Information and Text in Square Brackets</strong></h3>\n<p>Certain pieces of information intended for players appear <strong>in square brackets [ xxx ]</strong> throughout the adventure. They are provided to facilitate the discovery of <strong>Fennas Drúnin</strong>, its inhabitants and its surroundings, without burdening this introductory experience with excessive enquiries or Skill rolls concerning matters the characters might reasonably know or learn without difficulty.</p>\n<p>The Gamemaster is entirely free to <strong>read these passages aloud, paraphrase them or omit them</strong>, depending upon the characters' existing knowledge, the preferences of the group and the way they wish to introduce the town. If a particular piece of information would be more interesting to discover through conversation, from a non-player character or by using a Skill, the Gamemaster may simply reserve it for a more appropriate moment.</p>\n<p>These passages are therefore intended as an aid to running the adventure, which the Gamemaster may adapt freely to preserve the flow of the opening sessions and the pleasure of discovery.</p>\n</section></section>"
+          },
+          "sort": 800000,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {
+            "at-the-gates-of-fennas-drunin": {
+              "section": "A.1.7",
+              "language": "en"
+            }
+          },
+          "title": {
+            "show": true,
+            "level": 2
+          }
+        },
+        {
+          "_id": "56yFV5hULrOmCCFX",
+          "name": "A.1 — Introduction and Module Overview",
+          "type": "text",
+          "text": {
+            "format": 1,
+            "content": "<section class=\"gates-chapter-a\" data-gates-secret-layout=\"0.1.8\" data-section=\"A.1\" lang=\"en\">\n<p>This module offers an introductory adventure designed to gradually introduce players to <strong>MERP-ui</strong>, its adaptation of Middle-earth, and the rules of <strong>Rolemaster Unified (RMU)</strong>. Created to guide both players and the Gamemaster through their first steps, it combines learning the system's principal mechanics with the unfolding of a complete adventure, whose opening scenes are devoted to character creation.</p>\n<p><strong>Character creation is therefore an integral part of the narrative.</strong> Players progressively discover their characters' <strong>Race, Culture, Profession, Characteristics, Skills, Predispositions and Combat Training</strong>, before advancing to <strong>level 1</strong>. Each stage unfolds within the story, allowing players to establish their characters' origins, abilities and personal backgrounds while the adventure gradually takes shape through their choices. This approach is intended both to make the rules easier to understand and to give each character a genuine identity and place within Middle-earth from the very beginning. The Gamemaster, meanwhile, receives step-by-step guidance in discovering <strong>MERP-ui</strong> and the principal mechanics of <strong>RMU</strong>, introduced as they become relevant to the adventure.</p>\n<p>The adventure takes place in <strong>Fennas Drúnin</strong>, during the period covered by <em>The Fate of Fennas Drúnin</em>. It is a complete adventure that can be played independently of the campaign, although it has also been designed to serve as its natural prelude. Through their first encounters and investigations, the characters become acquainted with the town, its roads, its inhabitants and the surrounding countryside. Should they subsequently continue their adventures in <em>The Fate of Fennas Drúnin</em>, they will return to familiar places and encounter several people with whom they have already had an opportunity to establish relationships. The main campaign also provides the Gamemaster with the information needed to extend their exploration whenever their initiatives take them beyond the locations and events described in this module.</p>\n<p>Particular attention has been paid to the difficulty of encounters. <strong>Rolemaster Unified</strong> generally recommends reserving confrontations involving a significant risk of death for more experienced characters, with <em>Core Law</em> specifically advising that such encounters be introduced from <strong>level 3</strong> onwards. This adventure, however, accompanies the characters from <strong>level 1</strong>. Its early dangerous encounters have therefore been designed to introduce the combat rules, tactical movement and the consequences of the characters' decisions progressively, placing them against opponents they can reasonably hope to overcome. The final confrontation remains optional and should be adapted to the group's actual capabilities; negotiation, caution, retreat or seeking reinforcements are all legitimate ways of achieving their objectives.</p>\n<p>This first adventure should therefore allow players to develop confidence in their characters' abilities while the Gamemaster becomes familiar with a rich and demanding system in which the consequences of every action matter. The rules gradually find their place in the service of the narrative, while the choices made during these opening sessions may naturally shape events in the campaign to come.</p>\n<p><strong>More serious dangers will come soon enough…</strong></p>\n</section>"
+          },
+          "sort": 100000,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {
+            "at-the-gates-of-fennas-drunin": {
+              "section": "A.1",
+              "language": "en"
+            }
+          },
+          "title": {
+            "show": true,
+            "level": 1
+          }
+        }
+      ],
+      "folder": "eRcZSp0UF42YAsqE"
+    }
+  ]
+}

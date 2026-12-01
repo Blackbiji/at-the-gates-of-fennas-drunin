@@ -1,0 +1,918 @@
+{
+  "name": "Fennas Drunin",
+  "_id": "zbmB5Xn4XaVEMj3L",
+  "active": false,
+  "navigation": true,
+  "navOrder": 0,
+  "thumb": "modules/at-the-gates-of-fennas-drunin/assets/scenes/thumb-Y-_xvMdXzY_pepB1tws2pA.webp",
+  "width": 1447,
+  "height": 1087,
+  "padding": 0.25,
+  "shiftX": 0,
+  "shiftY": 0,
+  "initial": {
+    "x": 1243,
+    "y": 862,
+    "scale": 0.729
+  },
+  "initialLevel": "defaultLevel0000",
+  "grid": {
+    "type": 1,
+    "size": 100,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": true,
+  "fog": {
+    "mode": 1,
+    "colors": {
+      "explored": null,
+      "unexplored": null
+    }
+  },
+  "environment": {
+    "darknessLevel": 0,
+    "darknessLock": false,
+    "globalLight": {
+      "enabled": true,
+      "alpha": 0.5,
+      "bright": false,
+      "color": null,
+      "coloration": 1,
+      "luminosity": 0,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "cycle": true,
+    "base": {
+      "hue": 0,
+      "intensity": 0.2,
+      "luminosity": 0,
+      "saturation": 0,
+      "shadows": 0
+    },
+    "dark": {
+      "hue": 0.7138888888888889,
+      "intensity": 0,
+      "luminosity": -0.25,
+      "saturation": 0,
+      "shadows": 0
+    }
+  },
+  "transition": {
+    "type": null,
+    "duration": 1500,
+    "activeOnly": false
+  },
+  "drawings": [],
+  "tokens": [],
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "Level",
+      "elevation": {
+        "top": 20,
+        "bottom": 0
+      },
+      "background": {
+        "color": "#000000",
+        "src": "modules/at-the-gates-of-fennas-drunin/assets/scenes/Fennas%20Drunin%20ville.webp",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {}
+    }
+  ],
+  "lights": [],
+  "notes": [
+    {
+      "entryId": "666K7VQx86PbeBSl",
+      "pageId": "vAZyHf08ff5txNnT",
+      "global": false,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "x": 1222,
+      "y": 679,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "iconSize": 40,
+      "texture": {
+        "tint": "#ffffff",
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "alphaThreshold": 0
+      },
+      "text": "",
+      "fontFamily": "",
+      "fontSize": 32,
+      "textColor": "#ffffff",
+      "textAnchor": 1,
+      "_id": "kHrlex5icOqwj0Jd",
+      "flags": {},
+      "author": "UqZZZu4ymkNERs4c"
+    },
+    {
+      "entryId": "666K7VQx86PbeBSl",
+      "pageId": "zBJqsJ82TncSDc9G",
+      "global": false,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "x": 1386,
+      "y": 943,
+      "elevation": 0,
+      "sort": 1,
+      "locked": false,
+      "iconSize": 40,
+      "texture": {
+        "tint": "#ffffff",
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "alphaThreshold": 0
+      },
+      "text": "",
+      "fontFamily": "",
+      "fontSize": 32,
+      "textColor": "#ffffff",
+      "textAnchor": 1,
+      "_id": "bWG2t9jX4fTmpz6L",
+      "flags": {},
+      "author": "UqZZZu4ymkNERs4c"
+    },
+    {
+      "entryId": "666K7VQx86PbeBSl",
+      "pageId": "zxLrgCuldgLYtz5Y",
+      "global": false,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "x": 1069,
+      "y": 770,
+      "elevation": 0,
+      "sort": 2,
+      "locked": false,
+      "iconSize": 40,
+      "texture": {
+        "tint": "#ffffff",
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "alphaThreshold": 0
+      },
+      "text": "",
+      "fontFamily": "",
+      "fontSize": 32,
+      "textColor": "#ffffff",
+      "textAnchor": 1,
+      "_id": "BRhwN3bh1Wq1Tmmk",
+      "flags": {},
+      "author": "UqZZZu4ymkNERs4c"
+    },
+    {
+      "entryId": "666K7VQx86PbeBSl",
+      "pageId": "5wKihoPlRt9JSZBm",
+      "global": false,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "x": 1336,
+      "y": 513,
+      "elevation": 0,
+      "sort": 3,
+      "locked": false,
+      "iconSize": 40,
+      "texture": {
+        "tint": "#ffffff",
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "alphaThreshold": 0
+      },
+      "text": "",
+      "fontFamily": "",
+      "fontSize": 32,
+      "textColor": "#ffffff",
+      "textAnchor": 1,
+      "_id": "vIWyxbnsY2UFyJ63",
+      "flags": {},
+      "author": "UqZZZu4ymkNERs4c"
+    },
+    {
+      "entryId": "yHlcG0Cbit7l5TAh",
+      "pageId": null,
+      "global": false,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "x": 600,
+      "y": 1250,
+      "elevation": 0,
+      "sort": 4,
+      "locked": false,
+      "iconSize": 40,
+      "texture": {
+        "tint": "#ffffff",
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "alphaThreshold": 0
+      },
+      "text": "",
+      "fontFamily": "",
+      "fontSize": 32,
+      "textColor": "#ffffff",
+      "textAnchor": 1,
+      "_id": "tgVbljVuk9OWjPqe",
+      "flags": {},
+      "author": "UqZZZu4ymkNERs4c"
+    },
+    {
+      "entryId": "xgRcdgWeRLl5ahzr",
+      "pageId": "LFe7r6nizAbRGj3y",
+      "global": false,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "x": 1096,
+      "y": 889,
+      "elevation": 0,
+      "sort": 6,
+      "locked": false,
+      "iconSize": 40,
+      "texture": {
+        "tint": "#ffffff",
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "alphaThreshold": 0
+      },
+      "text": "",
+      "fontFamily": "",
+      "fontSize": 32,
+      "textColor": "#ffffff",
+      "textAnchor": 1,
+      "_id": "PVNgvve0junEaDn9",
+      "flags": {},
+      "author": "UqZZZu4ymkNERs4c"
+    },
+    {
+      "entryId": "xgRcdgWeRLl5ahzr",
+      "pageId": "oxqfrjznEcE397DO",
+      "global": false,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "x": 1027,
+      "y": 901,
+      "elevation": 0,
+      "sort": 7,
+      "locked": false,
+      "iconSize": 40,
+      "texture": {
+        "tint": "#ffffff",
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "alphaThreshold": 0
+      },
+      "text": "",
+      "fontFamily": "",
+      "fontSize": 32,
+      "textColor": "#ffffff",
+      "textAnchor": 1,
+      "_id": "g3sts5ifpn0UtFQE",
+      "flags": {},
+      "author": "UqZZZu4ymkNERs4c"
+    },
+    {
+      "entryId": "xgRcdgWeRLl5ahzr",
+      "pageId": "yeCIwWOEnQCQmPwq",
+      "global": false,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "x": 789,
+      "y": 1083,
+      "elevation": 0,
+      "sort": 8,
+      "locked": false,
+      "iconSize": 40,
+      "texture": {
+        "tint": "#ffffff",
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "alphaThreshold": 0
+      },
+      "text": "",
+      "fontFamily": "",
+      "fontSize": 32,
+      "textColor": "#ffffff",
+      "textAnchor": 1,
+      "_id": "HqW7yhJwNtDWnHsh",
+      "flags": {},
+      "author": "UqZZZu4ymkNERs4c"
+    },
+    {
+      "entryId": "UVLFD2XJPUYFjjkH",
+      "pageId": "BOkGN89UuRtrEEcn",
+      "global": false,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "x": 1325,
+      "y": 825,
+      "elevation": 0,
+      "sort": 9,
+      "locked": false,
+      "iconSize": 40,
+      "texture": {
+        "tint": "#ffffff",
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "alphaThreshold": 0
+      },
+      "text": "",
+      "fontFamily": "",
+      "fontSize": 32,
+      "textColor": "#ffffff",
+      "textAnchor": 1,
+      "_id": "TzBdgnKT3jRwDHRh",
+      "flags": {},
+      "author": "UqZZZu4ymkNERs4c"
+    },
+    {
+      "entryId": "UVLFD2XJPUYFjjkH",
+      "pageId": "ikVmXnjJG44zCC0S",
+      "global": false,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "x": 983,
+      "y": 686,
+      "elevation": 0,
+      "sort": 10,
+      "locked": false,
+      "iconSize": 40,
+      "texture": {
+        "tint": "#ffffff",
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "alphaThreshold": 0
+      },
+      "text": "",
+      "fontFamily": "",
+      "fontSize": 32,
+      "textColor": "#ffffff",
+      "textAnchor": 1,
+      "_id": "TXaEookblrnILgt1",
+      "flags": {},
+      "author": "UqZZZu4ymkNERs4c"
+    },
+    {
+      "entryId": "UVLFD2XJPUYFjjkH",
+      "pageId": "nA7wtRyYKnojk0Zt",
+      "global": false,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "x": 819,
+      "y": 970,
+      "elevation": 0,
+      "sort": 11,
+      "locked": false,
+      "iconSize": 40,
+      "texture": {
+        "tint": "#ffffff",
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "alphaThreshold": 0
+      },
+      "text": "",
+      "fontFamily": "",
+      "fontSize": 32,
+      "textColor": "#ffffff",
+      "textAnchor": 1,
+      "_id": "Ju1h3zSLgHJu6sBO",
+      "flags": {},
+      "author": "UqZZZu4ymkNERs4c"
+    },
+    {
+      "entryId": "UVLFD2XJPUYFjjkH",
+      "pageId": "E3iYZiztTW2R9ah8",
+      "global": false,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "x": 890,
+      "y": 1104,
+      "elevation": 0,
+      "sort": 12,
+      "locked": false,
+      "iconSize": 40,
+      "texture": {
+        "tint": "#ffffff",
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "alphaThreshold": 0
+      },
+      "text": "",
+      "fontFamily": "",
+      "fontSize": 32,
+      "textColor": "#ffffff",
+      "textAnchor": 1,
+      "_id": "E0udGSnqP6JSizeP",
+      "flags": {},
+      "author": "UqZZZu4ymkNERs4c"
+    },
+    {
+      "entryId": "cAYh9tEGeMKOcuUJ",
+      "pageId": "O6Hxkr3IhkyRQvSI",
+      "global": false,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "x": 943,
+      "y": 859,
+      "elevation": 0,
+      "sort": 13,
+      "locked": false,
+      "iconSize": 40,
+      "texture": {
+        "tint": "#ffffff",
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "alphaThreshold": 0
+      },
+      "text": "",
+      "fontFamily": "",
+      "fontSize": 32,
+      "textColor": "#ffffff",
+      "textAnchor": 1,
+      "_id": "c2ugIafTscvrHF8b",
+      "flags": {},
+      "author": "UqZZZu4ymkNERs4c"
+    },
+    {
+      "entryId": "cAYh9tEGeMKOcuUJ",
+      "pageId": "oS83gndhD8tIQ0WH",
+      "global": false,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "x": 1248,
+      "y": 867,
+      "elevation": 0,
+      "sort": 14,
+      "locked": false,
+      "iconSize": 40,
+      "texture": {
+        "tint": "#ffffff",
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "alphaThreshold": 0
+      },
+      "text": "",
+      "fontFamily": "",
+      "fontSize": 32,
+      "textColor": "#ffffff",
+      "textAnchor": 1,
+      "_id": "1tOLBD4N8Ze7jUOO",
+      "flags": {},
+      "author": "UqZZZu4ymkNERs4c"
+    },
+    {
+      "entryId": "cAYh9tEGeMKOcuUJ",
+      "pageId": "roiNMz9h5Z9FgjZ5",
+      "global": false,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "x": 1164,
+      "y": 761,
+      "elevation": 0,
+      "sort": 15,
+      "locked": false,
+      "iconSize": 40,
+      "texture": {
+        "tint": "#ffffff",
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "alphaThreshold": 0
+      },
+      "text": "",
+      "fontFamily": "",
+      "fontSize": 32,
+      "textColor": "#ffffff",
+      "textAnchor": 1,
+      "_id": "Hj3B5WwVPzeLbq6K",
+      "flags": {},
+      "author": "UqZZZu4ymkNERs4c"
+    },
+    {
+      "entryId": "cAYh9tEGeMKOcuUJ",
+      "pageId": "YhtJJbYSfhz0TusM",
+      "global": false,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "x": 1310,
+      "y": 1003,
+      "elevation": 0,
+      "sort": 16,
+      "locked": false,
+      "iconSize": 40,
+      "texture": {
+        "tint": "#ffffff",
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "alphaThreshold": 0
+      },
+      "text": "",
+      "fontFamily": "",
+      "fontSize": 32,
+      "textColor": "#ffffff",
+      "textAnchor": 1,
+      "_id": "2ZfbiLUKips2kDsy",
+      "flags": {},
+      "author": "UqZZZu4ymkNERs4c"
+    },
+    {
+      "entryId": "cAYh9tEGeMKOcuUJ",
+      "pageId": "pjpUrXeLraGzmDq9",
+      "global": false,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "x": 918,
+      "y": 589,
+      "elevation": 0,
+      "sort": 17,
+      "locked": false,
+      "iconSize": 40,
+      "texture": {
+        "tint": "#ffffff",
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "alphaThreshold": 0
+      },
+      "text": "",
+      "fontFamily": "",
+      "fontSize": 32,
+      "textColor": "#ffffff",
+      "textAnchor": 1,
+      "_id": "R69xhy76JBqrjtWd",
+      "flags": {},
+      "author": "UqZZZu4ymkNERs4c"
+    },
+    {
+      "entryId": "TP1Z48uUE66EaZIM",
+      "pageId": "Pl1PZ06qNWgfzB9i",
+      "global": false,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "x": 1104,
+      "y": 810,
+      "elevation": 0,
+      "sort": 18,
+      "locked": false,
+      "iconSize": 40,
+      "texture": {
+        "tint": "#ffffff",
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "alphaThreshold": 0
+      },
+      "text": "",
+      "fontFamily": "",
+      "fontSize": 32,
+      "textColor": "#ffffff",
+      "textAnchor": 1,
+      "_id": "JhxI4bNgzpjpYTCg",
+      "flags": {},
+      "author": "UqZZZu4ymkNERs4c"
+    },
+    {
+      "entryId": "TP1Z48uUE66EaZIM",
+      "pageId": "g7Yuc4VDiRhd4x81",
+      "global": false,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "x": 1110,
+      "y": 620,
+      "elevation": 0,
+      "sort": 19,
+      "locked": false,
+      "iconSize": 40,
+      "texture": {
+        "tint": "#ffffff",
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "alphaThreshold": 0
+      },
+      "text": "",
+      "fontFamily": "",
+      "fontSize": 32,
+      "textColor": "#ffffff",
+      "textAnchor": 1,
+      "_id": "tB8OzUwRQIiB6nhc",
+      "flags": {},
+      "author": "UqZZZu4ymkNERs4c"
+    },
+    {
+      "entryId": "TP1Z48uUE66EaZIM",
+      "pageId": "1x00ZQWfp4qSJ24R",
+      "global": false,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "x": 1200,
+      "y": 1000,
+      "elevation": 0,
+      "sort": 20,
+      "locked": false,
+      "iconSize": 40,
+      "texture": {
+        "tint": "#ffffff",
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "alphaThreshold": 0
+      },
+      "text": "",
+      "fontFamily": "",
+      "fontSize": 32,
+      "textColor": "#ffffff",
+      "textAnchor": 1,
+      "_id": "iw2YsJPGTffbzaUg",
+      "flags": {},
+      "author": "UqZZZu4ymkNERs4c"
+    },
+    {
+      "entryId": "TP1Z48uUE66EaZIM",
+      "pageId": "1b3Z5useOIf6Tbq1",
+      "global": false,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "x": 800,
+      "y": 900,
+      "elevation": 0,
+      "sort": 21,
+      "locked": false,
+      "iconSize": 40,
+      "texture": {
+        "tint": "#ffffff",
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "alphaThreshold": 0
+      },
+      "text": "",
+      "fontFamily": "",
+      "fontSize": 32,
+      "textColor": "#ffffff",
+      "textAnchor": 1,
+      "_id": "Vdwjd3LR1rjelmRW",
+      "flags": {},
+      "author": "UqZZZu4ymkNERs4c"
+    }
+  ],
+  "sounds": [],
+  "regions": [],
+  "tiles": [],
+  "walls": [
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 10,
+      "move": 20,
+      "sight": 10,
+      "sound": 10,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        400,
+        300,
+        1850,
+        300
+      ],
+      "_id": "NbQFA8k3zPKtKrC1"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 10,
+      "move": 20,
+      "sight": 10,
+      "sound": 10,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        1850,
+        300,
+        1850,
+        1388
+      ],
+      "_id": "Hy5nIc6a0l9KWGIy"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 10,
+      "move": 20,
+      "sight": 10,
+      "sound": 10,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        1850,
+        1388,
+        400,
+        1388
+      ],
+      "_id": "Ew59GrTdPQAeK4oF"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 10,
+      "move": 20,
+      "sight": 10,
+      "sound": 10,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        400,
+        1388,
+        400,
+        300
+      ],
+      "_id": "OingdwKst9O6Wv0J"
+    }
+  ],
+  "playlist": null,
+  "playlistSound": null,
+  "journal": null,
+  "journalEntryPage": null,
+  "weather": "",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "UqZZZu4ymkNERs4c": 3
+  },
+  "flags": {},
+  "navName": ""
+}

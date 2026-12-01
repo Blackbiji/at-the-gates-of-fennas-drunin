@@ -1,0 +1,100 @@
+{
+  "version": "0.1.12",
+  "chapter": "C",
+  "sources": [
+    {
+      "wordParagraph": 572,
+      "name": "Place du marché",
+      "source": "Place du marché(3).webp",
+      "target": "assets/images/Place_du_marche.webp",
+      "nativeDimensions": [
+        1821,
+        864
+      ],
+      "optimizedDimensions": [
+        1200,
+        569
+      ],
+      "nativeBytes": 420558,
+      "optimizedBytes": 160872,
+      "matchingMeanPixelDifference": 0.78
+    },
+    {
+      "wordParagraph": 762,
+      "name": "Mera Vann",
+      "source": "Mera Vann.webp",
+      "target": "assets/portraits/NPCS/Mera_Vann.webp",
+      "nativeDimensions": [
+        1122,
+        1402
+      ],
+      "optimizedDimensions": [
+        800,
+        1000
+      ],
+      "nativeBytes": 379632,
+      "optimizedBytes": 164202,
+      "matchingMeanPixelDifference": 0.93
+    },
+    {
+      "wordParagraph": 801,
+      "name": "Eric",
+      "source": "Eric.webp",
+      "target": "assets/portraits/NPCS/Eric.webp",
+      "nativeDimensions": [
+        1122,
+        1402
+      ],
+      "optimizedDimensions": [
+        800,
+        1000
+      ],
+      "nativeBytes": 400554,
+      "optimizedBytes": 165584,
+      "matchingMeanPixelDifference": 0.97
+    },
+    {
+      "wordParagraph": 818,
+      "name": "Marden",
+      "source": "Marden .webp",
+      "target": "assets/portraits/NPCS/Marden.webp",
+      "nativeDimensions": [
+        1122,
+        1402
+      ],
+      "optimizedDimensions": [
+        800,
+        1000
+      ],
+      "nativeBytes": 371706,
+      "optimizedBytes": 159274,
+      "matchingMeanPixelDifference": 1.27
+    },
+    {
+      "wordParagraph": 867,
+      "name": "Equipement de Polendur",
+      "source": "Equipement de Polendur(2).webp",
+      "target": "assets/images/Equipement_de_Polendur.webp",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "optimizedDimensions": [
+        1200,
+        675
+      ],
+      "nativeBytes": 229224,
+      "optimizedBytes": 113906,
+      "matchingMeanPixelDifference": 0.53
+    }
+  ],
+  "shareAssetsAcrossLanguages": true,
+  "englishSourceNotice": "Supplied English Word omits D.1.9 — The Grey Cloak. Full British-English translation generated from the approved French source, 34 matching paragraphs.",
+  "wordImageIndexes": {
+    "572": "Place du marché",
+    "762": "Mera Vann",
+    "801": "Eric",
+    "818": "Marden",
+    "867": "Equipement de Polendur"
+  }
+}

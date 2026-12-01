@@ -1,0 +1,332 @@
+{
+  "version": "0.1.27",
+  "language": "fr",
+  "items": [
+    {
+      "name": "Caisse au faux fond",
+      "type": "equipment",
+      "img": "systems/rmu/icons/svg/iron_crown_w.svg",
+      "system": {
+        "material": {
+          "materialId": "none"
+        },
+        "book": "At the Gates of Fennas Drúnin",
+        "treatment": "item",
+        "stackable": false,
+        "stackType": "",
+        "quantity": 1,
+        "equipped": "carried",
+        "name": "Caisse au faux fond",
+        "strength": 10,
+        "damage": 0,
+        "broken": false,
+        "cost": "0",
+        "isContainer": false,
+        "contains": [],
+        "weight": "0",
+        "weightUnit": "lbs",
+        "productionTime": {
+          "time": 1,
+          "units": "days",
+          "difficulty": 0
+        },
+        "itemSize": "Medium",
+        "sized": false,
+        "location": "",
+        "worn": false,
+        "magic": null,
+        "notes": "<p>Une caisse de transport en bois provenant du chargement de Toran. Sous son fond apparent se trouve un compartiment dissimulé, aménagé de manière à soustraire un petit objet aux regards lors d’un transport ordinaire.</p><p>Le compartiment est vide lorsqu’il est examiné après la fouille du chargement.</p>",
+        "filename": "generic"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "UqZZZu4ymkNERs4c": 3
+      },
+      "flags": {},
+      "_id": "776f34QBbecZvSIz"
+    },
+    {
+      "name": "Croquis de l’itinéraire de Toran",
+      "type": "equipment",
+      "img": "systems/rmu/icons/svg/iron_crown_w.svg",
+      "system": {
+        "material": {
+          "materialId": "none"
+        },
+        "book": "At the Gates of Fennas Drúnin",
+        "treatment": "item",
+        "stackable": false,
+        "stackType": "",
+        "quantity": 1,
+        "equipped": "carried",
+        "name": "Croquis de l’itinéraire de Toran",
+        "strength": 10,
+        "damage": 0,
+        "broken": false,
+        "cost": "0",
+        "isContainer": false,
+        "contains": [],
+        "weight": 0,
+        "weightUnit": "lbs",
+        "productionTime": {
+          "time": 1,
+          "units": "days",
+          "difficulty": 0
+        },
+        "itemSize": "Medium",
+        "sized": false,
+        "location": "",
+        "worn": false,
+        "magic": {
+          "craftingTime": "x1"
+        },
+        "notes": "<img src=\"modules/at-the-gates-of-fennas-drunin/assets/images/croquis%20itineraire.webp\"><p>Un croquis sommaire tracé par Edrin Vale sur une feuille de papier. Il indique les principaux repères de la route habituellement empruntée par Toran entre la ferme Brévan et Fennas Drúnin.</p><p>Ferme Brévan → carrefour du Vieux Talus → secteur du domaine Halden → pont de Bréda → Garde-Porte de Fennas Drúnin.</p><p>Les distances et les directions restent approximatives. Le dessin représente le trajet prévu, non les déplacements effectivement confirmés de Toran.</p>",
+        "filename": "generic"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "UqZZZu4ymkNERs4c": 3
+      },
+      "flags": {},
+      "_id": "v5wB42O3nCu1Cixx"
+    },
+    {
+      "name": "Deux petits sachets",
+      "type": "equipment",
+      "img": "systems/rmu/icons/svg/iron_crown_w.svg",
+      "system": {
+        "material": {
+          "materialId": "none"
+        },
+        "book": "At the Gates of Fennas Drúnin",
+        "treatment": "item",
+        "stackable": false,
+        "stackType": "",
+        "quantity": 1,
+        "equipped": "carried",
+        "name": "Deux petits sachets",
+        "strength": 10,
+        "damage": 0,
+        "broken": false,
+        "cost": "0",
+        "isContainer": false,
+        "contains": [],
+        "weight": "0",
+        "weightUnit": "lbs",
+        "productionTime": {
+          "time": 1,
+          "units": "days",
+          "difficulty": 0
+        },
+        "itemSize": "Medium",
+        "sized": false,
+        "location": "",
+        "worn": false,
+        "magic": null,
+        "notes": "<p>Deux petits sachets soigneusement fermés et enveloppés pour protéger leur contenu de l’humidité. Chacun renferme une petite quantité d’une substance dont la nature ne se distingue pas immédiatement.</p><p>L’aspect et l’odeur ne suffisent pas à l’identifier avec certitude. Le soin apporté au conditionnement suggère que le contenu présente une certaine valeur.</p>",
+        "filename": "generic"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "UqZZZu4ymkNERs4c": 3
+      },
+      "flags": {},
+      "_id": "LF4pEseAYRl43Zy2"
+    },
+    {
+      "name": "Fiche de recherche — Toran et son attelage",
+      "type": "equipment",
+      "img": "systems/rmu/icons/svg/iron_crown_w.svg",
+      "effects": [],
+      "system": {
+        "material": {
+          "materialId": "none"
+        },
+        "book": "At the Gates of Fennas Drúnin",
+        "treatment": "item",
+        "stackable": false,
+        "stackType": "",
+        "quantity": 1,
+        "equipped": "carried",
+        "name": "Fiche de recherche — Toran et son attelage",
+        "strength": 10,
+        "damage": 0,
+        "broken": false,
+        "cost": "0",
+        "isContainer": false,
+        "contains": [],
+        "weight": "0",
+        "weightUnit": "lbs",
+        "productionTime": {
+          "time": 1,
+          "units": "days",
+          "difficulty": 0
+        },
+        "itemSize": "Medium",
+        "sized": false,
+        "location": "",
+        "worn": false,
+        "magic": null,
+        "notes": "<p>Un feuillet rassemblant les renseignements communiqués par Edrin Vale au sujet de la livraison attendue. Il peut servir de notes aux voyageurs chargés de rechercher Toran.</p><ul><li><strong>Toran :</strong> environ quarante-cinq ans, taille moyenne, silhouette mince, barbe brune grisonnante ; porte habituellement un bonnet de laine lorsqu’il conduit.</li><li><strong>Brunet :</strong> vieux cheval bai, calme et robuste, habitué à tirer la charrette.</li><li><strong>Charrette :</strong> petit véhicule à deux roues, en bois sombre, dont le flanc droit porte une planche de remplacement plus claire ; grincement caractéristique dans les virages serrés.</li><li><strong>Départ :</strong> exploitation de Brennar Brévan, à l’est de Fennas Drúnin, vers 6 h (à confirmer).</li><li><strong>Arrivée prévue :</strong> marché de Fennas Drúnin, entre 9 h 30 et 10 h.</li><li><strong>Itinéraire habituel :</strong> ferme Brévan, carrefour du Vieux Talus, secteur du domaine Halden, pont de Bréda, Garde-Porte.</li><li><strong>Chargement :</strong> deux ballots de laine, un paquet de peaux, une caisse de vivres secs, une caisse d’outils et de petites fournitures, quelques autres produits de la ferme.</li><li>En cas de difficulté compromettant sérieusement sa livraison, Toran tente normalement de faire prévenir son destinataire.</li></ul>",
+        "filename": "generic"
+      },
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "ownership": {
+        "default": 0,
+        "UqZZZu4ymkNERs4c": 3
+      },
+      "_id": "b986e9cc72f37828"
+    },
+    {
+      "name": "Feuillet plié — Liste de ravitaillement",
+      "type": "equipment",
+      "img": "systems/rmu/icons/svg/iron_crown_w.svg",
+      "system": {
+        "material": {
+          "materialId": "none"
+        },
+        "book": "At the Gates of Fennas Drúnin",
+        "treatment": "item",
+        "stackable": false,
+        "stackType": "",
+        "quantity": 1,
+        "equipped": "carried",
+        "name": "Feuillet plié — Liste de ravitaillement",
+        "strength": 10,
+        "damage": 0,
+        "broken": false,
+        "cost": "0",
+        "isContainer": false,
+        "contains": [],
+        "weight": 0,
+        "weightUnit": "lbs",
+        "productionTime": {
+          "time": 1,
+          "units": "days",
+          "difficulty": 0
+        },
+        "itemSize": "Medium",
+        "sized": false,
+        "location": "",
+        "worn": false,
+        "magic": {
+          "craftingTime": "x1"
+        },
+        "notes": "<p>Une feuille de papier ordinaire, pliée plusieurs fois, couverte d’une écriture nette et dépourvue d’ornement. Elle ne porte ni signature ni nom de destinataire. En la dépliant, on découvre les indications suivantes :</p><blockquote><p><strong>Ravitaillement</strong></p><p>12 pelles<br>8 pics<br>3 caisses de clous<br>6 rouleaux de corde<br>Huile — 2 tonnelets<br>Vivres — 20 hommes / 10 jours</p><p>Livraison : deuxième nuit après la nouvelle lune<br>Point B — rive nord</p></blockquote><p>Au bas du feuillet figure une petite marque à l’encre : deux traits courts et parallèles barrés d’un troisième trait oblique.</p><p></p><img src=\"modules/at-the-gates-of-fennas-drunin/assets/images/Note%20Paquet%20FR.webp\">",
+        "filename": "generic"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "UqZZZu4ymkNERs4c": 3
+      },
+      "flags": {},
+      "_id": "q1Ip1zi1winnka9t"
+    },
+    {
+      "name": "Petit paquet de toile huilée",
+      "type": "equipment",
+      "img": "systems/rmu/icons/svg/iron_crown_w.svg",
+      "system": {
+        "material": {
+          "materialId": "none"
+        },
+        "book": "At the Gates of Fennas Drúnin",
+        "treatment": "item",
+        "stackable": false,
+        "stackType": "",
+        "quantity": 1,
+        "equipped": "carried",
+        "name": "Petit paquet de toile huilée",
+        "strength": 10,
+        "damage": 0,
+        "broken": false,
+        "cost": "0",
+        "isContainer": false,
+        "contains": [],
+        "weight": "0",
+        "weightUnit": "lbs",
+        "productionTime": {
+          "time": 1,
+          "units": "days",
+          "difficulty": 0
+        },
+        "itemSize": "Medium",
+        "sized": false,
+        "location": "",
+        "worn": false,
+        "magic": null,
+        "notes": "<p>Ce petit paquet tient aisément dans une main. Une toile épaisse imprégnée d’huile a été soigneusement repliée sur elle-même, puis maintenue par plusieurs tours de ficelle solidement nouée. L’enveloppe protège son contenu de l’humidité et des manipulations ordinaires du transport.</p><p>Sa taille permet de le glisser dans une besace ou sous un vêtement. Aucun nom, aucune adresse ni aucun sceau ne figure à l’extérieur.</p>",
+        "filename": "generic"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "UqZZZu4ymkNERs4c": 3
+      },
+      "flags": {},
+      "_id": "FcU67XRn3OMVAtaE"
+    },
+    {
+      "name": "Registre commercial d’Edrin Vale",
+      "type": "equipment",
+      "_id": "n7VErUfGfUXykay2",
+      "img": "systems/rmu/icons/svg/iron_crown_w.svg",
+      "system": {
+        "material": {
+          "materialId": "none"
+        },
+        "book": "At the Gates of Fennas Drúnin",
+        "treatment": "item",
+        "stackable": false,
+        "stackType": "",
+        "quantity": 1,
+        "equipped": "carried",
+        "name": "Registre commercial d’Edrin Vale",
+        "strength": 10,
+        "damage": 0,
+        "broken": false,
+        "cost": "0",
+        "isContainer": false,
+        "contains": [],
+        "weight": "0",
+        "weightUnit": "lbs",
+        "productionTime": {
+          "time": 1,
+          "units": "days",
+          "difficulty": 0
+        },
+        "itemSize": "Medium",
+        "sized": false,
+        "location": "",
+        "worn": false,
+        "magic": null,
+        "notes": "<p>Un petit registre commercial que le marchand conserve auprès de ses marchandises. Il lui sert à suivre les opérations de son commerce et les livraisons attendues.</p><p>Les inscriptions précises de ce registre ne sont pas reproduites dans le scénario. Edrin peut expliquer de vive voix les dispositions prises pour la livraison de Toran.</p>",
+        "filename": "generic"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "UqZZZu4ymkNERs4c": 3
+      },
+      "flags": {}
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "version": "0.1.27",
+  "language": "en",
+  "items": [
+    {
+      "name": "Crate with a False Bottom",
+      "type": "equipment",
+      "img": "systems/rmu/icons/svg/iron_crown_w.svg",
+      "effects": [],
+      "system": {
+        "material": {
+          "materialId": "none"
+        },
+        "book": "At the Gates of Fennas Drúnin",
+        "treatment": "item",
+        "stackable": false,
+        "stackType": "",
+        "quantity": 1,
+        "name": "Crate with a False Bottom",
+        "strength": 10,
+        "damage": 0,
+        "broken": false,
+        "cost": "0",
+        "isContainer": false,
+        "contains": [],
+        "weight": "0",
+        "weightUnit": "lbs",
+        "productionTime": {
+          "time": 1,
+          "units": "days",
+          "difficulty": 0
+        },
+        "itemSize": "Medium",
+        "sized": false,
+        "location": "",
+        "worn": false,
+        "magic": null,
+        "notes": "<p>A wooden transport crate from Toran’s cargo. Beneath its apparent bottom is a concealed compartment designed to keep a small object out of sight during ordinary transport.</p><p>The compartment is empty when examined after the cargo has been searched.</p>",
+        "filename": "generic"
+      },
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_id": "776f34QBbecZvSIz"
+    },
+    {
+      "name": "Sketch of Toran’s Route",
+      "type": "equipment",
+      "img": "systems/rmu/icons/svg/iron_crown_w.svg",
+      "effects": [],
+      "system": {
+        "material": {
+          "materialId": "none"
+        },
+        "book": "At the Gates of Fennas Drúnin",
+        "treatment": "item",
+        "stackable": false,
+        "stackType": "",
+        "quantity": 1,
+        "name": "Sketch of Toran’s Route",
+        "strength": 10,
+        "damage": 0,
+        "broken": false,
+        "cost": "0",
+        "isContainer": false,
+        "contains": [],
+        "weight": "0",
+        "weightUnit": "lbs",
+        "productionTime": {
+          "time": 1,
+          "units": "days",
+          "difficulty": 0
+        },
+        "itemSize": "Medium",
+        "sized": false,
+        "location": "",
+        "worn": false,
+        "magic": null,
+        "notes": "<p>A rough sketch drawn by Edrin Vale upon a sheet of paper, showing the principal landmarks along the route Toran habitually follows between Brévan’s Farm and Fennas Drúnin.</p><p>Brévan’s Farm → Junction by the Old Embankment → Halden Estate Area → Bréda Bridge → Gatekeep of Fennas Drúnin.</p><p>Distances and directions are approximate. The drawing represents the intended journey, not Toran’s confirmed movements.</p>",
+        "filename": "generic"
+      },
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_id": "v5wB42O3nCu1Cixx"
+    },
+    {
+      "name": "Two Small Packets",
+      "type": "equipment",
+      "img": "systems/rmu/icons/svg/iron_crown_w.svg",
+      "effects": [],
+      "system": {
+        "material": {
+          "materialId": "none"
+        },
+        "book": "At the Gates of Fennas Drúnin",
+        "treatment": "item",
+        "stackable": false,
+        "stackType": "",
+        "quantity": 1,
+        "name": "Two Small Packets",
+        "strength": 10,
+        "damage": 0,
+        "broken": false,
+        "cost": "0",
+        "isContainer": false,
+        "contains": [],
+        "weight": "0",
+        "weightUnit": "lbs",
+        "productionTime": {
+          "time": 1,
+          "units": "days",
+          "difficulty": 0
+        },
+        "itemSize": "Medium",
+        "sized": false,
+        "location": "",
+        "worn": false,
+        "magic": null,
+        "notes": "<p>Two small packets carefully sealed and wrapped to protect their contents from moisture. Each contains a small quantity of a substance whose nature is not immediately apparent.</p><p>Neither appearance nor smell is sufficient to identify it with certainty. The care taken over the packaging suggests that its contents are of some value.</p>",
+        "filename": "generic"
+      },
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_id": "LF4pEseAYRl43Zy2"
+    },
+    {
+      "name": "Search Reference Sheet — Toran and His Team",
+      "type": "equipment",
+      "img": "systems/rmu/icons/svg/iron_crown_w.svg",
+      "effects": [],
+      "system": {
+        "material": {
+          "materialId": "none"
+        },
+        "book": "At the Gates of Fennas Drúnin",
+        "treatment": "item",
+        "stackable": false,
+        "stackType": "",
+        "quantity": 1,
+        "name": "Search Reference Sheet — Toran and His Team",
+        "strength": 10,
+        "damage": 0,
+        "broken": false,
+        "cost": "0",
+        "isContainer": false,
+        "contains": [],
+        "weight": "0",
+        "weightUnit": "lbs",
+        "productionTime": {
+          "time": 1,
+          "units": "days",
+          "difficulty": 0
+        },
+        "itemSize": "Medium",
+        "sized": false,
+        "location": "",
+        "worn": false,
+        "magic": null,
+        "notes": "<p>A sheet gathering the essential details supplied by Edrin Vale concerning the expected delivery, intended as a reference for those searching for Toran.</p><ul><li><strong>Toran:</strong> approximately forty-five years old, average height, lean build, brown beard beginning to turn grey. Usually wears a woollen cap while driving.</li><li><strong>Brunet:</strong> elderly bay horse, calm, sturdy and accustomed to pulling the cart.</li><li><strong>Cart:</strong> small two-wheeled vehicle of dark wood, with a noticeably lighter replacement plank on the right-hand side. Distinctive creaking sound when taking tight bends.</li><li><strong>Departure:</strong> Brennar Brévan’s farm, east of Fennas Drúnin, around 6:00 AM (to be confirmed).</li><li><strong>Expected arrival:</strong> market in Fennas Drúnin, between 9:30 and 10:00 AM.</li><li><strong>Usual route:</strong> Brévan’s Farm, Junction by the Old Embankment, Halden Estate Area, Bréda Bridge, Gatekeep.</li><li><strong>Known cargo:</strong> two bales of wool, one bundle of hides, a crate of dry provisions, a crate of tools and small supplies, and a few additional products from the farm.</li><li>When faced with a difficulty seriously threatening a delivery, Toran ordinarily tries to send word to its intended recipient.</li></ul>",
+        "filename": "generic"
+      },
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_id": "b986e9cc72f37828"
+    },
+    {
+      "name": "Folded Sheet — Supply List",
+      "type": "equipment",
+      "img": "systems/rmu/icons/svg/iron_crown_w.svg",
+      "effects": [],
+      "system": {
+        "material": {
+          "materialId": "none"
+        },
+        "book": "At the Gates of Fennas Drúnin",
+        "treatment": "item",
+        "stackable": false,
+        "stackType": "",
+        "quantity": 1,
+        "name": "Folded Sheet — Supply List",
+        "strength": 10,
+        "damage": 0,
+        "broken": false,
+        "cost": "0",
+        "isContainer": false,
+        "contains": [],
+        "weight": "0",
+        "weightUnit": "lbs",
+        "productionTime": {
+          "time": 1,
+          "units": "days",
+          "difficulty": 0
+        },
+        "itemSize": "Medium",
+        "sized": false,
+        "location": "",
+        "worn": false,
+        "magic": null,
+        "notes": "<p>An ordinary sheet of paper, folded several times, bearing neat, unadorned handwriting. It carries neither a signature nor the name of a recipient. Unfolding it reveals the following instructions:</p><blockquote><p><strong>Supplies</strong></p><p>12 shovels<br>8 pickaxes<br>3 crates of nails<br>6 coils of rope<br>Oil — 2 small barrels<br>Provisions — 20 men / 10 days</p><p>Delivery: second night after the new moon<br>Point B — north bank</p></blockquote><p>At the bottom of the sheet is a small mark drawn in ink: two short, parallel strokes crossed by a third, diagonal stroke.</p>",
+        "filename": "generic"
+      },
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_id": "q1Ip1zi1winnka9t"
+    },
+    {
+      "name": "Small Oilcloth-Wrapped Package",
+      "type": "equipment",
+      "img": "systems/rmu/icons/svg/iron_crown_w.svg",
+      "effects": [],
+      "system": {
+        "material": {
+          "materialId": "none"
+        },
+        "book": "At the Gates of Fennas Drúnin",
+        "treatment": "item",
+        "stackable": false,
+        "stackType": "",
+        "quantity": 1,
+        "name": "Small Oilcloth-Wrapped Package",
+        "strength": 10,
+        "damage": 0,
+        "broken": false,
+        "cost": "0",
+        "isContainer": false,
+        "contains": [],
+        "weight": "0",
+        "weightUnit": "lbs",
+        "productionTime": {
+          "time": 1,
+          "units": "days",
+          "difficulty": 0
+        },
+        "itemSize": "Medium",
+        "sized": false,
+        "location": "",
+        "worn": false,
+        "magic": null,
+        "notes": "<p>This small package fits easily into one hand. Thick cloth impregnated with oil has been carefully folded upon itself and secured with several turns of tightly knotted string. The wrapping protects its contents from moisture and ordinary handling during transport.</p><p>It is compact enough to slip into a satchel or beneath a garment. No name, address or seal appears upon the wrapping.</p>",
+        "filename": "generic"
+      },
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_id": "FcU67XRn3OMVAtaE"
+    },
+    {
+      "name": "Edrin Vale’s Trade Ledger",
+      "type": "equipment",
+      "img": "systems/rmu/icons/svg/iron_crown_w.svg",
+      "effects": [],
+      "system": {
+        "material": {
+          "materialId": "none"
+        },
+        "book": "At the Gates of Fennas Drúnin",
+        "treatment": "item",
+        "stackable": false,
+        "stackType": "",
+        "quantity": 1,
+        "name": "Edrin Vale’s Trade Ledger",
+        "strength": 10,
+        "damage": 0,
+        "broken": false,
+        "cost": "0",
+        "isContainer": false,
+        "contains": [],
+        "weight": "0",
+        "weightUnit": "lbs",
+        "productionTime": {
+          "time": 1,
+          "units": "days",
+          "difficulty": 0
+        },
+        "itemSize": "Medium",
+        "sized": false,
+        "location": "",
+        "worn": false,
+        "magic": null,
+        "notes": "<p>A small trade ledger kept by the merchant beside his goods, used to keep track of his business and expected deliveries.</p><p>The adventure does not reproduce the individual entries in the ledger. Edrin can explain the arrangements made for Toran’s delivery in person.</p>",
+        "filename": "generic"
+      },
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_id": "n7VErUfGfUXykay2"
+    }
+  ]
+}
