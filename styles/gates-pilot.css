@@ -68,38 +68,41 @@
   max-width: min(100%, 940px); border: 1px solid rgba(55,44,30,.20); }
 .gates-chapter-b .gates-portrait img { max-width: min(100%, 270px); }
 .gates-chapter-b .gates-screenshot img { max-width: min(100%, 840px); }
-.gates-chapter-b .gates-rmu-table { width: 100%; border-collapse: collapse;
+table.gates-rmu-table.gates-rmu-table { width: 100%; border-collapse: collapse;
   margin: 1em 0; font-size: .96em; }
-.gates-chapter-b .gates-rmu-table :is(th,td) { border: 1px solid rgba(65,48,31,.48);
+table.gates-rmu-table.gates-rmu-table :is(th,td) { border: 1px solid rgba(65,48,31,.48);
   vertical-align: top; padding: .4em .55em; }
-.gates-chapter-b .gates-rmu-table th { font-weight: 700; background: rgba(107,79,45,.08); }
-.gates-chapter-b .gates-rmu-table p { margin: 0 0 .4em; text-align: left; }
+table.gates-rmu-table.gates-rmu-table th { font-weight: 700; background: rgba(107,79,45,.08); }
+table.gates-rmu-table.gates-rmu-table p { margin: 0 0 .4em; text-align: left; }
 /* SECRET is a native Foundry class, not just a visual box. The engine enforces
  * player visibility; this rule only improves GM-facing spacing. */
 .gates-chapter-b section.gates-gm-secret { margin: .65em 0 1.25em; }
 
 
-/* 0.1.9 — RMU tables on light Journal parchment.
+/* 0.1.9 / 0.1.32 — RMU tables on light Journal parchment.
+ * The explicit table class is the scope, independent of the chapter wrapper.
+ * Repeating the class preserves the original selector specificity, including
+ * in editors that retain the table class but omit the chapter wrapper.
  * Foundry's dark-theme table rules used to paint body rows nearly black,
  * while MERP-ui kept dark text. A fixed, HIGH-CONTRAST palette on this
  * module's own tables overrides alternating row, hover and theme colours.
  * Do not affect other Journals, RMU interface tables, Secrets or Blockquotes.
  */
-.gates-chapter-b table.gates-rmu-table {
+table.gates-rmu-table.gates-rmu-table {
   background-color: #fbf8f1 !important;
   background-image: none !important;
   color: #2b2119 !important;
   border: 1px solid #a69680 !important;
   border-collapse: collapse !important;
 }
-.gates-chapter-b table.gates-rmu-table :is(thead, tbody, tfoot, tr) {
+table.gates-rmu-table.gates-rmu-table :is(thead, tbody, tfoot, tr) {
   background-color: #fbf8f1 !important;
   background-image: none !important;
   color: #2b2119 !important;
 }
 /* Every individual CELL needs its own opaque background: styling the TR
  * alone cannot neutralise Foundry table-cell backgrounds. */
-.gates-chapter-b table.gates-rmu-table tr > :is(td, th) {
+table.gates-rmu-table.gates-rmu-table tr > :is(td, th) {
   background: #fbf8f1 !important;
   background-image: none !important;
   color: #2b2119 !important;
@@ -108,19 +111,19 @@
   text-shadow: none !important;
   vertical-align: top;
 }
-.gates-chapter-b table.gates-rmu-table tr:not(:first-child):nth-child(even) > :is(td, th) {
+table.gates-rmu-table.gates-rmu-table tr:not(:first-child):nth-child(even) > :is(td, th) {
   background: #f0e9dc !important;
 }
-.gates-chapter-b table.gates-rmu-table tr:first-child > :is(th, td) {
+table.gates-rmu-table.gates-rmu-table tr:first-child > :is(th, td) {
   background: #dfd4c2 !important;
   font-weight: 700;
 }
-.gates-chapter-b table.gates-rmu-table :is(th, td) :is(p, span, strong, b, em, i, a) {
+table.gates-rmu-table.gates-rmu-table :is(th, td) :is(p, span, strong, b, em, i, a) {
   color: #2b2119 !important;
   text-shadow: none !important;
   background-color: transparent !important;
 }
-.gates-chapter-b table.gates-rmu-table :is(th, td) p {
+table.gates-rmu-table.gates-rmu-table :is(th, td) p {
   line-height: 1.35;
   margin-bottom: .35em;
 }

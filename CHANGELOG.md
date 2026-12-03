@@ -1,5 +1,9 @@
 # Changelog / Historique
 
+## 0.1.32 — 2026-12-03
+- Extended the existing light-parchment table styles to all tables explicitly marked `gates-rmu-table`, regardless of chapter, including editors that preserve this class.
+- Preserved the existing palette and selector specificity; other Journal elements and unmarked tables remain unchanged.
+
 ## 0.1.31 — 2026-11-30
 - Updated from the author's latest French World and local module; synchronized the English edition.
 - Standardized Feagwin and Havre-Roseaux spellings; corrected portrait and token references.
