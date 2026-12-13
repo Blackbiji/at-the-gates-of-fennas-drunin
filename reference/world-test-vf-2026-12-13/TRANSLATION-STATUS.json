@@ -9,7 +9,8 @@
     "F": "702415bb063b518c52865c527606d8a33bd40418",
     "G": "ff41b57017f59f30945f9d17d927413a48aa85e8",
     "H": "5ac8f0f0f2f0cc8ffed62c7d576ce7b75471831a",
-    "I": "7efd180f7aa844e160fc3f2d99372b1392a558a3"
+    "I": "7efd180f7aa844e160fc3f2d99372b1392a558a3",
+    "I_supplement": "2295539b09d2ec3c8f1da0f9b79037f59a1fa4b6"
   },
   "protocol": [
     "Use only the original French World test pages stored beside this manifest. Verify the source blob SHA before translating.",
@@ -38,8 +39,27 @@
       "segments": 671,
       "secrets": 3,
       "blob": "08f470c84b4d5f0dda7e40728afc1f69f803017f"
+    },
+    "H": {
+      "range": "Entire chapter",
+      "pages": 5,
+      "segments": 664,
+      "secrets": 9,
+      "blob": "b662c1441ea7e69366fe51b3e3e236b60b3d8baa"
+    },
+    "I": {
+      "range": "Entire chapter, confrontation, aftermath and conclusion",
+      "pages": 10,
+      "segments": 1408,
+      "secrets": 41,
+      "blob": "fb8d1ec070a32ad92f107bc8d4d2873d7e5a6910"
     }
   },
-  "next": "H — translate directly from the archived World test chapter-h.json",
-  "scope": "Structural checks passed; no runtime validation in Foundry performed. Chapters H and I not yet translated from this reference."
+  "next": "Package the working branch and test import into a new RMU V14 world.",
+  "scope": "World test source corrections E.2.5 through I complete; structural checks passed. No runtime validation in Foundry performed. Earlier chapters and other journal collections not re-audited here.",
+  "notes": [
+    "Chapter I supplement contains six original World test pages not included in the initial four-page source extract.",
+    "Chapter I section numbering and cross-references reconciled; original page IDs and HTML tag sequences retained.",
+    "Isolated source text fragments L and T retained pending typographic review."
+  ]
 }
