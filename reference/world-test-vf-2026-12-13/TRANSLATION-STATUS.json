@@ -1,0 +1,45 @@
+{
+  "archive": "test-gates-merp-ui-vf-7 WORLD LOCAL 13 12 2026(1).zip",
+  "archive_sha256": "8a0eab80541d78c44dd8ead6dd424aa69213a912a483a6f322e2127aae3843cf",
+  "reference_branch": "reference/world-test-vf-2026-12-13",
+  "working_branch": "work/gates-en-e25-validated",
+  "backup_branch": "backup/gates-en-before-world-test-correction-2026-12-13",
+  "source_blob_shas": {
+    "E": "85e4a2bbc17b706430a5b15540caf75a0d794231",
+    "F": "702415bb063b518c52865c527606d8a33bd40418",
+    "G": "ff41b57017f59f30945f9d17d927413a48aa85e8",
+    "H": "5ac8f0f0f2f0cc8ffed62c7d576ce7b75471831a",
+    "I": "7efd180f7aa844e160fc3f2d99372b1392a558a3"
+  },
+  "protocol": [
+    "Use only the original French World test pages stored beside this manifest. Verify the source blob SHA before translating.",
+    "Translate every text segment into formal British English, without narrative adaptation, additions or omissions. Only correct demonstrably inconsistent chapter cross-references.",
+    "Preserve exact HTML structure, page IDs and order, image references, UUID targets and original secret block positions and IDs. Never introduce new secret blocks.",
+    "Commit complete sections to the working branch and read back for structural comparison."
+  ],
+  "verified": {
+    "E": {
+      "range": "E.2.5–E.2.8",
+      "pages": 4,
+      "segments": 320,
+      "secrets": 0,
+      "blob": "6c14024c856f739639fbcde12be0cc786d6c322c"
+    },
+    "F": {
+      "range": "F.1–F.4",
+      "pages": 4,
+      "segments": 748,
+      "secrets": 1,
+      "blob": "3e5c73f1f42f3e823eec2b2e325c268dbf6927d2"
+    },
+    "G": {
+      "range": "Entire chapter",
+      "pages": 9,
+      "segments": 671,
+      "secrets": 3,
+      "blob": "08f470c84b4d5f0dda7e40728afc1f69f803017f"
+    }
+  },
+  "next": "H — translate directly from the archived World test chapter-h.json",
+  "scope": "Structural checks passed; no runtime validation in Foundry performed. Chapters H and I not yet translated from this reference."
+}
