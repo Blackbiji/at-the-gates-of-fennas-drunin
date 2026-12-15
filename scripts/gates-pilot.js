@@ -1,4 +1,5 @@
 import {registerAppearanceSettings, initialiseAppearance} from "./gates-appearance.js";
+import {installSceneLinkPrompt} from "./gates-scene-links.js";
 import {installEdition} from "./gates-edition-027.js";
 import {installWelcomeHooks, reconcileWelcome, repairPlayerFolder} from "./gates-welcome-029.js";
 const MODULE_ID = "at-the-gates-of-fennas-drunin";
@@ -233,6 +234,7 @@ Hooks.once("ready",async()=>{
  if(game.system?.id!=="rmu")return;
  await initialiseAppearance();
  if(!game.user?.isGM)return;
+ installSceneLinkPrompt();
  let lang=game.settings.get(MODULE_ID,LANG_SETTING)||game.settings.get(MODULE_ID,PENDING_SETTING)||"";
  if(!game.modules.get("merp-ui")?.active){ui.notifications.warn(msg(lang||game.i18n?.lang,"Au Seuil du Garde-Porte nécessite MERP-ui actif.","At the Gates requires MERP-ui to be active."));return;}
  try{
