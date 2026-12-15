@@ -1811,6 +1811,32 @@
         "folder": "eRcZSp0UF42YAsqE",
         "kind": "adventure",
         "name": "Guide d’installation et de configuration de MERP-UI"
+      },
+      {
+        "id": "84c443267d9d06d0",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Campagnes et Environs"
+        ],
+        "folder": "eEisRyiqXc7KrVkS",
+        "kind": "npc",
+        "name": "Garmyr"
+      },
+      {
+        "id": "1cfc71e1e5ddcf14",
+        "file": "npcs/journals.fr.json",
+        "path": [
+          "Annexes",
+          "Personnalités et petites gens",
+          "Fennas Drunin",
+          "Campagnes et Environs"
+        ],
+        "folder": "eEisRyiqXc7KrVkS",
+        "kind": "npc",
+        "name": "Toran"
       }
     ],
     "en": [
@@ -2869,21 +2895,47 @@
         "folder": "Oo5nrsSCkDSjruuI",
         "kind": "npc",
         "name": "Mareth"
+      },
+      {
+        "id": "13f47c1ceb38a400",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Countryside and Surroundings"
+        ],
+        "folder": "Fzft0J9vXtr03VO1",
+        "kind": "npc",
+        "name": "Garmyr"
+      },
+      {
+        "id": "2a58e8bda60a89a4",
+        "file": "npcs/journals.en.json",
+        "path": [
+          "Appendices",
+          "Notable Figures and Ordinary Folk",
+          "Fennas Drúnin",
+          "Countryside and Surroundings"
+        ],
+        "folder": "Fzft0J9vXtr03VO1",
+        "kind": "npc",
+        "name": "Toran"
       }
     ]
   },
   "counts": {
     "fr": {
       "actors": 65,
-      "journals": 87,
-      "pages": 922,
+      "journals": 89,
+      "pages": 955,
       "scenes": 3,
       "items": 7
     },
     "en": {
       "actors": 65,
-      "journals": 86,
-      "pages": 921,
+      "journals": 88,
+      "pages": 954,
       "scenes": 3,
       "items": 7
     }

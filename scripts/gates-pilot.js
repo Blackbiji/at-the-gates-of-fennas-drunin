@@ -1,10 +1,11 @@
+import {registerAppearanceSettings, initialiseAppearance} from "./gates-appearance.js";
 import {installEdition} from "./gates-edition-027.js";
 import {installWelcomeHooks, reconcileWelcome, repairPlayerFolder} from "./gates-welcome-029.js";
 const MODULE_ID = "at-the-gates-of-fennas-drunin";
 const LANG_SETTING = "chosenLanguage";
 const PENDING_SETTING = "pendingLanguage028";
 const SYNC_SETTING = "languageSync028";
-const VERSION = "0.1.31";
+const VERSION = "0.1.43";
 const WELCOME_SCENE_ID = "hx9CzJabk4CnR1TK";
 const isFR = (lang) => lang === "fr";
 const msg = (lang,fr,en) => isFR(lang)?fr:en;
@@ -17,6 +18,7 @@ const DP_RESERVE_VALUE = 25;
 function registerNpcSettings(){game.settings.register(MODULE_ID,"gatesNpcBilingualImportCompleted",{scope:"world",config:false,type:Boolean,default:false});}
 Hooks.once("init", () => {
   registerNpcSettings();
+  registerAppearanceSettings();
   game.settings.register(MODULE_ID,PENDING_SETTING,{scope:"world",config:false,type:String,default:""});
   game.settings.register(MODULE_ID,SYNC_SETTING,{scope:"client",config:false,type:String,default:""});
   game.settings.register(MODULE_ID, LANG_SETTING, {
@@ -221,13 +223,16 @@ async function applyLanguage(lang){
   await game.settings.set(MODULE_ID,LANG_SETTING,lang);
   await game.settings.set(MODULE_ID,PENDING_SETTING,"");
   ui.notifications.info(`${titleFor(lang)} — ${msg(lang,"Installation terminée. Bienvenue à Fennas Drúnin !","Installation complete. Welcome to Fennas Drúnin!")}`);
+  await initialiseAppearance();
   await synchronise(lang,{initial:!previous,force:!previous});
   return result;
  }finally{installing=false;}
 }
 Hooks.once("ready",async()=>{
  installWelcomeHooks();
- if(game.system?.id!=="rmu"||!game.user?.isGM)return;
+ if(game.system?.id!=="rmu")return;
+ await initialiseAppearance();
+ if(!game.user?.isGM)return;
  let lang=game.settings.get(MODULE_ID,LANG_SETTING)||game.settings.get(MODULE_ID,PENDING_SETTING)||"";
  if(!game.modules.get("merp-ui")?.active){ui.notifications.warn(msg(lang||game.i18n?.lang,"Au Seuil du Garde-Porte nécessite MERP-ui actif.","At the Gates requires MERP-ui to be active."));return;}
  try{
